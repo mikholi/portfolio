@@ -1,10 +1,10 @@
 import React from "react"
+import './CV.css'
 
 const CV = () => {
-
-    return(
-        <div>
-            No joo semmosta se on gg
+    return (
+        <div className="CV-div" id="cv">
+            <div className="cv-title">Työkokemus</div>
         </div>
     )
 }

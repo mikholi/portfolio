@@ -1,10 +1,38 @@
 import React from "react"
+import './Projects.css'
+
+
+
+const projects = [
+    {
+        title: "Portfolio",
+        description: "Oma portfolio-sivusto joka tehty Reactilla.",
+        github: "https://github.com",
+        tech: ["React", "CSS"]
+
+    }
+]
 
 const Projects = () => {
 
-    return(
-        <div>
-            No joo semmosta se on näin on
+    return (
+        <div className="projects-div" id="projects">
+            <div className="projects-title">Projektit</div>
+            <div className="projects-list">
+                {projects.map((project, index) => (
+                    <div className="project-card" key={index}>
+                        <h3>{project.title}</h3>
+                        <p>{project.description}</p>
+                        <div className="project-tech">
+                            {project.tech.map((t, i) => <span key={i}>{t}</span>)}
+                        </div>
+                        <div className="project-links">
+                            {project.github && <a href={project.github} target="_blank" rel="noreferrer">GitHub</a>}
+                            {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Demo</a>}
+                        </div>
+                    </div>
+                ))}
+            </div>
         </div>
     )
 }
