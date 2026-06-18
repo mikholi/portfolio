@@ -9,7 +9,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 1rem 2rem;
-    background: transparent;
+    background:transparent;
     transition: background 0.4s ease, backdrop-filter 0.4s ease, box-shadow 0.4s ease;
 }
 
@@ -23,17 +23,32 @@
 .navbar-links {
     display: flex;
     gap: 2rem;
-    font-size: 15px;
+    font-size: 25px;
+    margin-right: 10rem;
 }
 
 .navbar-links a {
     text-decoration: none;
+    color: white;
+    transition: color 0.9s ease;
+}
+
+.navbar-links.scrolled a {
     color: black;
+    text-decoration: none;
+    transition: color 0.9s ease;
 }
 
 .logo {
     font-weight: bold;
-    padding-left: 1.2rem;
-    font-size: larger;
+    padding-left: 3.2rem;
+    font-size: 3.0rem;
+    color:white;
+}
+
+.logo.scrolled {
     color: black;
+    font-size: 3.0rem;
+    padding-left: 3.2rem;
+    font-weight: bold;
 }

@@ -30,11 +30,19 @@
     max-width: 60%;
 }
 
+.hello {
+    font-weight: bold;
+    color: var(--accent-hover);
+    font-size: 2.0rem;
+    line-height: 1.6;
+}
+
 .aboutmetitle {
     font-weight: bold;
     color: var(--accent-hover);
     font-size: 3.0rem;
     line-height: 1.6;
+    
 }
 
 .aboutmetext {

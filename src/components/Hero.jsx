@@ -7,11 +7,11 @@ const Hero = () => {
     return(
        <div className="hero">
         <div className="aboutme">
+            <div className="hello">HEI, OLEN</div>
             <div className="aboutmetitle">
                 Mikko Keränen
             </div>
-            <div className="aboutmetext">Hei, olen Mikko Keränen.
-                Tällä hetkellä opiskelen Oulun Ammattikorkeakoulussa tietojenkäsittelyn tradenomiksi.
+            <div className="aboutmetext">
                 
             </div>
         </div>
