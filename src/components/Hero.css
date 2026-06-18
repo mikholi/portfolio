@@ -10,12 +10,13 @@
         radial-gradient(ellipse at 20% 80%, rgba(100, 255, 218, 0.04) 0%, transparent 50%),
         var(--bg-primary);
     min-height: 100vh;
+    position: relative;
     
 }
 
 .profilepic img {
-    width: 300px;
-    height: 300px;
+    width: 400px;
+    height: 400px;
     object-fit: cover;
     margin-left: auto;
     border-radius: 50%;
