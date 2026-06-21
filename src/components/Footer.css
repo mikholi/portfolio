@@ -1,0 +1,15 @@
+.footer {
+    text-align: center;
+    padding: 3rem 2 rem;
+    border-top: 1px solid #2a1f0e;
+    font-size: 0.9rem;
+    letter-spacing: 0.2rem;
+    line-height: 2;
+    background-color: white;
+}
+
+.footer-text {
+    color: black;
+}
+
+

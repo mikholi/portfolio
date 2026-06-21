@@ -21,7 +21,7 @@ const Hero = () => {
             />
             
             <div className="aboutmetext">
-                
+                No niin ja tervetuloa meikäläisen sivuille!
             </div>
         </div>
         <div className="profilepic">
