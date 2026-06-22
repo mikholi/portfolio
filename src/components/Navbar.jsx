@@ -17,7 +17,7 @@ const Navbar = () => {
             <div className={`logo ${scrolled ? 'scrolled' : ''}`}>MK</div>
             <div className={`navbar-links ${scrolled ? 'scrolled' : ''}`}>
                 <a href="#hero">Etusivu</a>
-                <a href="#cv">CV</a>
+                <a href="#jobs">CV</a>
                 <a href="#projects">Projects</a>
             </div>
         </nav>

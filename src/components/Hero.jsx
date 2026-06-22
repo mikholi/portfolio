@@ -21,7 +21,8 @@ const Hero = () => {
             />
             
             <div className="aboutmetext">
-                No niin ja tervetuloa meikäläisen sivuille!
+                Opiskelen tällä hetkellä viimeistä vuotta tietojenkäsittelyn tradenomiksi Oulun ammattikorkeakoulussa. Tarkoitus olisi 
+                valmistua vuoden 2026 joulukuussa. 
             </div>
         </div>
         <div className="profilepic">
