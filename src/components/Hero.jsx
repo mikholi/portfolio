@@ -21,8 +21,14 @@ const Hero = () => {
             />
             
             <div className="aboutmetext">
-                Opiskelen tällä hetkellä viimeistä vuotta tietojenkäsittelyn tradenomiksi Oulun ammattikorkeakoulussa. Tarkoitus olisi 
-                valmistua vuoden 2026 joulukuussa. 
+                <TypeAnimation
+                    sequence={["Meikä opiskelee tradenomiksi ja musta tulee toivottavasti viisas jätkä", 2500]}
+                    wrapper="div"
+                    className="aboutmetext"
+                    speed={1}
+                    cursor={true}
+                    repeat={3}
+            />
             </div>
         </div>
         <div className="profilepic">

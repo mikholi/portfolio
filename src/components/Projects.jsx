@@ -16,6 +16,7 @@ const projects = [
 const Projects = () => {
 
     return (
+        
         <div className="projects-div" id="projects">
             <div className="projects-title">Projektit</div>
             <div className="projects-list">

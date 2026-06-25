@@ -17,6 +17,7 @@
 
 .footer-text {
     color: black;
+    font-size: 1.0rem;
 }
 
 .social-media-links {
@@ -25,6 +26,11 @@
     display: flex;
     justify-content: center;
     gap: 20px;
+}
+
+.copyright-text {
+    font-size: 0.5rem;
+    color: black;
 }
 
 

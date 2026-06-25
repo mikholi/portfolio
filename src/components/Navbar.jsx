@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react"
 
 import './Navbar.css'
 
+
+
 const Navbar = () => {
 
     const [scrolled, setScrolled] = useState(false)
@@ -15,6 +17,7 @@ const Navbar = () => {
     return(
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
             <div className={`logo ${scrolled ? 'scrolled' : ''}`}>MK</div>
+
             <div className={`navbar-links ${scrolled ? 'scrolled' : ''}`}>
                 <a href="#hero">Etusivu</a>
                 <a href="#jobs">CV</a>
