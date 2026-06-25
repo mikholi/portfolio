@@ -84,3 +84,18 @@
     border-bottom-color: var(--accent);
 }
 
+@media (max-width: 768px) {
+    .projects-div {
+        padding: 3rem 1.5rem;
+        margin-top: 3rem;
+    }
+
+    .projects-title {
+        font-size: 2rem;
+    }
+
+    .projects-list {
+        grid-template-columns: 1fr;
+    }
+}
+
