@@ -64,7 +64,7 @@
     background-color: azure;
 
     /*Modalin sijoittelut, tarkista vielä nämä */
-    width: 500px;
+    width: 800px;
     max-width: 90vw;
     max-height: 80vh;
     overflow-y: auto;
@@ -107,13 +107,20 @@
     color: black;
 }
 
+.modalContent {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
 .modalProfilepic {
-    width: 400px;
-    height: 400px;
+    width: 200px;
+    height: 200px;
     object-fit: cover;
-    margin-left: auto;
+    border: 3px solid black;
     border-radius: 50%;
-    border: 3px solid #4dd9be;
+    flex-shrink: 0;
 }
 
 .closeModal {
