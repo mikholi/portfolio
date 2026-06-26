@@ -37,11 +37,19 @@ const Hero = () => {
                                 <p className="modalTitle">MIKKO KERÄNEN</p>
 
                                 <div className="modalContent">
-                                    <p className="modalText">
-                                        Opiskelen tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä etsin aktiivisesti
-                                        ammattiharjoittelupaikkaa, jotta voisin valmistua vuoden 2026 joulukuussa. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
-                                        ja työni valmistui keväällä 2026. Olen erittäin kiinnostunut front-end developerin työtehtävistä kuten myös tekoälyn hyödyntämisestä työtehtävissä.
-                                    </p>
+                                    <div className="modalLeft">
+                                        <p className="modalText">
+                                            Opiskelen tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä etsin aktiivisesti
+                                            ammattiharjoittelupaikkaa, jotta voisin valmistua vuoden 2026 joulukuussa. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
+                                            ja työni valmistui keväällä 2026. Olen erittäin kiinnostunut front-end developerin työtehtävistä kuten myös tekoälyn hyödyntämisestä työtehtävissä.
+                                        </p>
+                                        <p className="skillTitle">TAIDOT</p>
+                                        <div className="skillBadges">
+                                            {["React", "React Native", "HTML", "CSS", "WordPress"].map(skill => (
+                                                <span key={skill} className="skillBadge">{skill}</span>
+                                            ))}
+                                        </div>
+                                    </div>
                                     <img className="modalProfilepic" src={modalprofilepic} alt="ModalPic" />
                                 </div>
 

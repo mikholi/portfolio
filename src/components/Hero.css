@@ -61,7 +61,7 @@
 }
 
 .modal {
-    background-color: azure;
+    background-color: white;
 
     /*Modalin sijoittelut, tarkista vielä nämä */
     width: 800px;
@@ -107,6 +107,13 @@
     color: black;
 }
 
+.skillTitle {
+    margin-top: 2rem;
+    font-size: 2rem;
+    color: black;
+    font-weight: bold;
+}
+
 .modalContent {
     display: flex;
     flex-direction: row;
@@ -121,6 +128,30 @@
     border: 3px solid black;
     border-radius: 50%;
     flex-shrink: 0;
+}
+
+.modalLeft {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.skillBadges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.0rem;
+    margin-top: 1rem;
+}
+
+.skillBadge {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-weight: 500;
 }
 
 .closeModal {
