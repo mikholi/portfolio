@@ -23,10 +23,10 @@ const Hero = () => {
             />
             
             <div className="aboutmetext">
-                <p>wuppiduu</p>
+                <p>Tervetuloa portfolio-sivulleni! Sivultani löydät tietoa minusta ja projekteista mitä olen tähän mennessä tehnyt. </p>
                 
          {/*Tähän lisätään about-me modal*/}
-            <button className="modalButton" onClick={() => setOpen(true)}>Lisätietoja</button>
+            <button className="modalButton" onClick={() => setOpen(true)}>KUKA MINÄ OLEN</button>
             {open && (
                 <div className="modal-overlay" onClick={() => setOpen(false)}>
                     <div className="modal" onClick={e => e.stopPropagation()}>
