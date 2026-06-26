@@ -2,6 +2,7 @@ import React, { useState } from "react"
 import { TypeAnimation } from "react-type-animation"
 import Stars from "./Stars"
 import profilepic from "../assets/profilepic.jpeg"
+import modalprofilepic from "../assets/modalprofilepic.jpeg"
 import './Hero.css'
 
 const Hero = () => {
@@ -30,8 +31,15 @@ const Hero = () => {
             {open && (
                 <div className="modal-overlay" onClick={() => setOpen(false)}>
                     <div className="modal" onClick={e => e.stopPropagation()}>
-                        <button onClick={() => setOpen(false)}>X</button>
-                        <p className="modalButtonText">Tässä lisätietoja meikästä</p>
+                        <button className="closeModal" onClick={() => setOpen(false)}>X</button>
+                        <p className="modalTitle">MIKKO KERÄNEN</p>
+                        <p className="modalText">Opiskelen tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä etsin aktiivisesti
+                            ammattiharjoittelupaikkaa, jotta voisin valmistua vuoden 2026 joulukuussa. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
+                            ja työni valmistui keväällä 2026. Olen erittäin kiinnostunut front-end developerin työtehtävistä kuten myös tekoälyn hyödyntämisestä työtehtävissä. 
+                            <div className="modalProfilepic">
+                                <img src={modalprofilepic} alt="ModalPic"></img>
+                            </div>
+                        </p>
                     </div>
                 </div>
             )}
