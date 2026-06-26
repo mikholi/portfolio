@@ -53,6 +53,24 @@
     padding: 1rem 0;
 }
 
+.modal-overlay {
+    position: fixed;
+    inset: 0;           /* täyttää koko ruudun */
+    background: rgba(0,0,0,0.5);
+    z-index: 100;
+}
+
+.modal {
+    background-color: azure;
+}
+
+.modalButton {
+    padding: 0.5rem 1rem;
+    
+    
+}
+
+
 @media (max-width: 768px) {
     .hero {
         flex-direction: column-reverse;
@@ -80,3 +98,4 @@
         font-size: 2rem;
     }
 }
+

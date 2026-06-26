@@ -1,10 +1,12 @@
-import React from "react"
+import React, { useState } from "react"
 import { TypeAnimation } from "react-type-animation"
 import Stars from "./Stars"
 import profilepic from "../assets/profilepic.jpeg"
 import './Hero.css'
 
 const Hero = () => {
+
+    const [open, setOpen] =useState(false)
 
     return(
        <div className="hero">
@@ -21,20 +23,23 @@ const Hero = () => {
             />
             
             <div className="aboutmetext">
-                <TypeAnimation
-                    sequence={["Meikä opiskelee tradenomiksi ja musta tulee toivottavasti viisas jätkä", 2500]}
-                    wrapper="div"
-                    className="aboutmetext"
-                    speed={1}
-                    cursor={true}
-                    repeat={3}
-            />
+                <p>wuppiduu</p>
+                
+         {/*Tähän lisätään about-me modal*/}
+            <button className="modalButton" onClick={() => setOpen(true)}>Lisätietoja</button>
+            {open && (
+                <div className="modal-overlay" onClick={() => setOpen(false)}>
+                    <div className="modal" onClick={e => e.stopPropagation()}>
+                        <button onClick={() => setOpen(false)}>X</button>
+                        <p className="modalButtonText">Tässä lisätietoja meikästä</p>
+                    </div>
+                </div>
+            )}
             </div>
         </div>
         <div className="profilepic">
         <img src={profilepic} alt="Profiili" />
         </div>
-        
        </div>
     );
 }
