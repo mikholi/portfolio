@@ -22,7 +22,7 @@ const Stars = () => {
     }, [])
 
 
-    return <div className="stars-container" ref={containerRef} style={{ position: 'absolute' }} />
+    return <div className="stars-container" ref={containerRef} />
 
 }
 

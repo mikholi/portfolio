@@ -8,7 +8,7 @@ const Hero = () => {
 
     return(
        <div className="hero">
-            <Stars />
+            
         <div className="aboutme">
             <div className="hello">HEI, OLEN</div>
             <TypeAnimation
