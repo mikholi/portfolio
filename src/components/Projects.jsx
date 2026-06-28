@@ -10,7 +10,15 @@ const projects = [
         github: "https://github.com",
         tech: ["React", "CSS"]
 
-    }
+    },
+
+    {
+        title: "Opinnäytetyö",
+        description: "Opinnäytetyöni, joka valmistui keväällä 2026. Työ käsittelee mobiilisovelluksen kehittämistä vibe-koodausta apuna käyttäen.",
+        link: "https://www.theseus.fi/handle/10024/925362",
+        tech: [],
+
+    },
 ]
 
 const Projects = () => {
@@ -30,6 +38,7 @@ const Projects = () => {
                         <div className="project-links">
                             {project.github && <a href={project.github} target="_blank" rel="noreferrer">GitHub</a>}
                             {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Demo</a>}
+                            {project.link && <div className="project-link"><a href={project.link} target="_blank" rel="noreferrer">Linkki Theseukseen</a></div>}
                         </div>
                     </div>
                 ))}

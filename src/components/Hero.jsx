@@ -52,7 +52,6 @@ const Hero = () => {
                                     </div>
                                     <img className="modalProfilepic" src={modalprofilepic} alt="ModalPic" />
                                 </div>
-
                             </div>
                         </div>
                     )}
