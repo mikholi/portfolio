@@ -25,7 +25,6 @@ const Footer = () => {
                     </a>
             
             </div>
-            <p className="footer-text">Ota yhteyttä!</p>
             <p className="copyright-text">© Mikko Keränen {year}</p>
         </footer>
     )

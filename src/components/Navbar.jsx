@@ -20,8 +20,10 @@ const Navbar = () => {
 
             <div className={`navbar-links ${scrolled ? 'scrolled' : ''}`}>
                 <a href="#hero">Etusivu</a>
+                <a href="#education">Koulutus</a>
                 <a href="#jobs">CV</a>
-                <a href="#projects">Projects</a>
+                <a href="#projects">Projektit</a>
+                <a href="#contact">Ota yhteyttä</a>
             </div>
         </nav>
     )

@@ -1,0 +1,43 @@
+import React from "react";
+import './Education.css'
+
+
+const education = [
+    {
+        title: "Merkonomi, asiakaspalvelu ja markkinointi",
+        school: "Raahen Porvari- ja kauppakoulu",
+        graduation: "2010",
+    },
+    {
+        title: "Varastonhoitaja, logistiikan perustutkinto",
+        school: "OSAO, Kempele",
+        graduation: "2021",
+    },
+    {
+        title: "Tradenomi, tietojenkäsittely",
+        school: "Oulun Ammattikorkeakoulu",
+        graduation: "Joulukuu, 2026",
+    },
+]
+
+
+const Education = () => {
+
+    return (
+
+        <div className="education-div" id="education">
+            <div className="education-title">Koulutus</div>
+            <div className="education-list">
+                {education.map((edu, index) => (
+                    <div className="education-card" key={index}>
+                        <h3>{edu.title}</h3>
+                        <p>{edu.school}</p>
+                        <p className="education-graduation">{edu.graduation}</p>
+                    </div>
+                ))}
+            </div>
+        </div>
+    )
+}
+
+export default Education

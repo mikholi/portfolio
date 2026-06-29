@@ -5,6 +5,7 @@ import CV from "./components/CV"
 import Projects from "./components/Projects"
 import Footer from "./components/Footer"
 import Stars from "./components/Stars"
+import Education from "./components/Education"
 
 const App = () => {
   return (
@@ -13,6 +14,7 @@ const App = () => {
       <div style={{ position: "relative", zIndex: 1 }}>
         <Navbar />
         <Hero />
+        <Education />
         <CV />
         <Projects />
         <Footer />
