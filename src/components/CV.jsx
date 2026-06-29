@@ -7,21 +7,24 @@ import peztime from '../assets/peztime-logo.svg'
 const jobs = [
     {
         logo: arina,
-        title:"Myyjän retale",
-        description:"Paska duunia kaikkineen",
-        skills:["Hyvät hermot"]
+        title:"Myyjä",
+        time: "2008-2021",
+        description:"Työskentelin Osuuskauppa Arinan kahdessa hypermarketissa, Raahe ja Kempeleessä. Vuosien varrella työskentelin kassalla, päivittäis- ja käyttötavaraosastoilla. Tämän lisäksi tein varastomiehen tuurauksia ja viimeiset vuodet toimin myyjävahtimestarina.",
+        skills:[""]
     },
     {
         logo: valio,
         title: "Logistiikkatyöntekijä",
-        description: "Semmosta sekin",
-        skills:["Paljon voimaa!"]
+        time: "2021-2026",
+        description: "Aloitin Valiolla saapuvan tavaran varastolla kesätyöläisenä jonka jälkeen siirryin jakeluvarastolla. Työ on fyysistä ääniohjattua keräilyä.",
+        skills:["   "]
     },
     {
         logo: peztime,
         title: "Harjoittelija",
+        time: "syyskuu-lokakuu 2026",
         description: "Uusia juttuja",
-        skills: ["Flutter basics"]
+        skills: ["Ensimmäisessä harjoittelussa pääsin tutustumaan mobiilisovelluksen manuaalitestaukseen sekä perehtymään Flutterin alkeisiin."]
     }
 ]
 
@@ -36,6 +39,7 @@ const CV = () => {
                     <div className="jobs-card" key={index}>
                         <img src={job.logo} alt={job.title} className="job-logo"/>
                     <h3>{job.title}</h3>
+                    <h4>{job.time}</h4>
                     <p>{job.description}</p>
                     <div className="job-skills">
                         {job.skills.map((t, i) => <span key={i}>{t}</span>)}

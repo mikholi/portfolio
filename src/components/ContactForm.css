@@ -1,0 +1,133 @@
+.contact-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem 6rem;
+    margin-top: 6rem;
+    background:
+        radial-gradient(ellipse at 30% 50%, rgba(100, 255, 218, 0.07) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 80%, rgba(100, 255, 218, 0.04) 0%, transparent 50%),
+        var(--bg-primary);
+}
+
+.contact-title {
+    font-weight: bold;
+    color: var(--accent);
+    font-size: 3.0rem;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+    align-self: flex-start;
+}
+
+.contact-subtitle {
+    color: #8892b0;
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 1rem;
+    margin-bottom: 2.5rem;
+    align-self: flex-start;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+.contact-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    color: var(--accent);
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: rgba(100, 255, 218, 0.04);
+    border: 1px solid rgba(100, 255, 218, 0.15);
+    border-radius: 8px;
+    color: #ccd6f6;
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 0.95rem;
+    padding: 0.75rem 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: rgba(100, 255, 218, 0.5);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #4a5568;
+}
+
+.contact-error {
+    color: #ff6b6b;
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 0.8rem;
+    margin-top: 0.2rem;
+}
+
+.contact-submit {
+    background-color: var(--accent);
+    color: var(--bg-primary);
+    padding: 0.85rem 2rem;
+    border-radius: 8px;
+    border: 1px solid rgba(100, 255, 218, 0.15);
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0px 2px 8px rgba(100, 255, 218, 0.3);
+    transition: background-color 0.2s ease;
+    align-self: flex-start;
+}
+
+.contact-submit:hover:not(:disabled) {
+    background-color: var(--accent-hover);
+}
+
+.contact-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.contact-success {
+    color: var(--accent);
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 1.1rem;
+    text-align: center;
+    padding: 2rem;
+    border: 1px solid rgba(100, 255, 218, 0.15);
+    border-radius: 8px;
+    background: rgba(100, 255, 218, 0.04);
+}
+
+@media (max-width: 768px) {
+    .contact-div {
+        padding: 3rem 1.5rem;
+        margin-top: 3rem;
+    }
+
+    .contact-title {
+        font-size: 2rem;
+    }
+
+    .contact-submit {
+        align-self: stretch;
+        text-align: center;
+    }
+}

@@ -5,6 +5,7 @@ import profilepic from "../assets/profilepic.jpeg"
 import modalprofilepic from "../assets/modalprofilepic.jpeg"
 import './Hero.css'
 
+
 const Hero = () => {
 
     const [open, setOpen] = useState(false)
@@ -26,7 +27,7 @@ const Hero = () => {
                 <div className="aboutmetext">
                     <p>Tervetuloa portfolio-sivulleni! Sivultani löydät tietoa minusta ja projekteista mitä olen tähän mennessä tehnyt. </p>
 
-                    {/*Tähän lisätään about-me modal*/}
+                    
                     <button className="modalButton" onClick={() => setOpen(true)}>KUKA MINÄ OLEN</button>
 
                     {open && (
@@ -41,7 +42,7 @@ const Hero = () => {
                                         <p className="modalText">
                                             Opiskelen tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä etsin aktiivisesti
                                             ammattiharjoittelupaikkaa, jotta voisin valmistua vuoden 2026 joulukuussa. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
-                                            ja työni valmistui keväällä 2026. Olen erittäin kiinnostunut front-end developerin työtehtävistä kuten myös tekoälyn hyödyntämisestä työtehtävissä.
+                                            ja työni valmistui keväällä 2026. Olen kiinnostunut front-end developerin työtehtävistä ja kartoittamaan lisää kokemusta ja tietämystä harjoittelun kautta.
                                         </p>
                                         <p className="skillTitle">TAIDOT</p>
                                         <div className="skillBadges">

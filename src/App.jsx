@@ -6,6 +6,7 @@ import Projects from "./components/Projects"
 import Footer from "./components/Footer"
 import Stars from "./components/Stars"
 import Education from "./components/Education"
+import ContactForm from "./components/ContactForm"
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
         <Education />
         <CV />
         <Projects />
+        <ContactForm />
         <Footer />
       </div>
     </>

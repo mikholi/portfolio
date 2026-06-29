@@ -1,5 +1,9 @@
 import React from "react"
 import './Projects.css'
+import { FiGithub } from "react-icons/fi";
+import { IoIosLink } from "react-icons/io";
+
+
 
 
 
@@ -19,6 +23,20 @@ const projects = [
         tech: [],
 
     },
+
+    {
+        title: "Exercise App",
+        description: "Harjoitussovellus, joka tehtiin koulussa. Sovelluksella voi valita parista treenityypistä ja treenit voi tallentaa localstorageen.",
+        github: "https://github.com/mikholi/exercise-app",
+        tech: ["React Native", "Javascript"]
+    },
+
+    {
+        title: "Recipe Bank",
+        description: "Ryhmätyönä toteutettu mobiilisovellus, jossa käyttäjä voi tallentaa reseptejä sekä laatimaan kauppalistoja.",
+        github: "https://github.com/psaavala/reseptipankki",
+        tech: ["React Native", "Javascript"]    
+    }
 ]
 
 const Projects = () => {
@@ -36,9 +54,9 @@ const Projects = () => {
                             {project.tech.map((t, i) => <span key={i}>{t}</span>)}
                         </div>
                         <div className="project-links">
-                            {project.github && <a href={project.github} target="_blank" rel="noreferrer">GitHub</a>}
+                            {project.github && <a href={project.github} target="_blank" rel="noreferrer"> <FiGithub /> GitHub</a>}
                             {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Demo</a>}
-                            {project.link && <div className="project-link"><a href={project.link} target="_blank" rel="noreferrer">Linkki Theseukseen</a></div>}
+                            {project.link && <div className="project-link"><a href={project.link} target="_blank" rel="noreferrer"> <IoIosLink /> Linkki Theseukseen</a></div>}
                         </div>
                     </div>
                 ))}
