@@ -31,6 +31,9 @@
     text-decoration: none;
     color: white;
     transition: color 0.9s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
 }
 
 .navbar-links.scrolled a {

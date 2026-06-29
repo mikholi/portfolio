@@ -10,7 +10,7 @@ const Hero = () => {
     const [open, setOpen] = useState(false)
 
     return(
-        <div className="hero">
+        <div className="hero" id="hero">
 
             <div className="aboutme">
                 <div className="hello">HEI, OLEN</div>

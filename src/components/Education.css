@@ -19,8 +19,14 @@
 
 .education-list {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
     gap: 2rem;
+}
+
+.education-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 1rem);
 }
 
 .education-card {
@@ -68,5 +74,11 @@
 
     .education-list {
         grid-template-columns: 1fr;
+    }
+
+    .education-card:last-child {
+        grid-column: auto;
+        justify-self: stretch;
+        width: 100%;
     }
 }
