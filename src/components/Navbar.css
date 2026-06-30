@@ -81,7 +81,7 @@
 }
 
 .hamburger.scrolled span {
-    background: black;
+    background: white;
 }
 
 /* X-animaatio kun valikko auki */
@@ -117,7 +117,7 @@
         right: 0;
         width: 70%;
         height: 100vh;
-        background: rgba(20, 20, 20, 0.97);
+        background: rgba(255, 255, 255, 0.97);
         padding: 5rem 2rem 2rem;
         gap: 2rem;
         font-size: 20px;
@@ -132,7 +132,7 @@
 
     .navbar-links a,
     .navbar-links.scrolled a {
-        color: white;
+        color: black;
     }
 }
 
