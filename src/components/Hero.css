@@ -141,6 +141,7 @@
     flex-wrap: wrap;
     gap: 1.0rem;
     margin-top: 1rem;
+    justify-content: center;
 }
 
 .skillBadge {
@@ -202,6 +203,10 @@
 
     .aboutmetitle {
         font-size: 2rem;
+    }
+
+    .aboutmetitle-occupation {
+        font-size: 1.rem;
     }
 
     .modal {

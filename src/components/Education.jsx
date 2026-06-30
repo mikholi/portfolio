@@ -6,17 +6,17 @@ const education = [
     {
         title: "Merkonomi, asiakaspalvelu ja markkinointi",
         school: "Raahen Porvari- ja kauppakoulu",
-        graduation: "2010",
+        graduation: "2007 - 2010",
     },
     {
         title: "Varastonhoitaja, logistiikan perustutkinto",
         school: "OSAO, Kempele",
-        graduation: "2021",
+        graduation: "2020 - 2021",
     },
     {
         title: "Tradenomi, tietojenkäsittely",
         school: "Oulun Ammattikorkeakoulu",
-        graduation: "Joulukuu, 2026",
+        graduation: "2023 - nykyhetki",
     },
 ]
 

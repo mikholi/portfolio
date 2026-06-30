@@ -15,8 +15,8 @@ const App = () => {
       <div style={{ position: "relative", zIndex: 1 }}>
         <Navbar />
         <Hero />
-        <Education />
         <CV />
+        <Education />
         <Projects />
         <ContactForm />
         <Footer />

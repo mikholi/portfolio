@@ -15,6 +15,7 @@ const Hero = () => {
 
             <div className="aboutme">
                 <div className="hello">HEI, OLEN</div>
+                
                 <TypeAnimation
                     sequence={["Mikko Keränen", 1000]}
                     wrapper="div"
@@ -23,6 +24,15 @@ const Hero = () => {
                     cursor={true}
                     repeat={0}
                 />
+                <TypeAnimation
+                    sequence={["Tietojenkäsittelyn opiskelija", 2000]}
+                    wrapper="div"
+                    className="aboutmetitle-occupation"
+                    speed={1}
+                    cursor={true}
+                    repeat={0}
+                />
+
 
                 <div className="aboutmetext">
                     <p>Tervetuloa portfolio-sivulleni! Sivultani löydät tietoa minusta ja projekteista mitä olen tähän mennessä tehnyt. </p>

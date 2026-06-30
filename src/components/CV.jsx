@@ -5,6 +5,23 @@ import valio from '../assets/valio.png'
 import peztime from '../assets/peztime-logo.svg'
 
 const jobs = [
+    
+    
+    {
+        logo: peztime,
+        title: "Harjoittelija",
+        time: "syyskuu-lokakuu 2026",
+        description: "Ensimmäisessä harjoittelussa pääsin tutustumaan mobiilisovelluksen manuaalitestaukseen sekä perehtymään Flutterin alkeisiin.",
+        skills: [""]
+    },
+    {
+        logo: valio,
+        title: "Logistiikkatyöntekijä",
+        time: "2021-nykyheti",
+        description: "Aloitin Valiolla saapuvan tavaran varastolla kesätyöläisenä jonka jälkeen siirryin jakeluvarastolla. Työkuvaan kuului saapuvan tavaran vastaanotto ja sen kirjaaminen taustajärjestelmään. Opin tuona aikana SAP-ohjelmiston perusteet. Tämän jälkeen olen työskennellyt jakeluvarastolla, joka on ääniohjattua puhekeräilyä.",
+        skills:["   "]
+    },
+
     {
         logo: arina,
         title:"Myyjä",
@@ -12,20 +29,6 @@ const jobs = [
         description:"Työskentelin Osuuskauppa Arinan kahdessa hypermarketissa, Raahe ja Kempeleessä. Vuosien varrella työskentelin kassalla, päivittäis- ja käyttötavaraosastoilla. Tämän lisäksi tein varastomiehen tuurauksia ja viimeiset vuodet toimin myyjävahtimestarina.",
         skills:[""]
     },
-    {
-        logo: valio,
-        title: "Logistiikkatyöntekijä",
-        time: "2021-2026",
-        description: "Aloitin Valiolla saapuvan tavaran varastolla kesätyöläisenä jonka jälkeen siirryin jakeluvarastolla. Työ on fyysistä ääniohjattua keräilyä.",
-        skills:["   "]
-    },
-    {
-        logo: peztime,
-        title: "Harjoittelija",
-        time: "syyskuu-lokakuu 2026",
-        description: "Uusia juttuja",
-        skills: ["Ensimmäisessä harjoittelussa pääsin tutustumaan mobiilisovelluksen manuaalitestaukseen sekä perehtymään Flutterin alkeisiin."]
-    }
 ]
 
 
