@@ -114,6 +114,15 @@
     font-weight: bold;
 }
 
+.language-skills {
+    margin-top: 2rem;
+    font-size: 2rem;
+    color: black;
+    font-weight: bold;
+}
+
+
+
 .modalContent {
     display: flex;
     flex-direction: row;

@@ -60,6 +60,17 @@ const Hero = () => {
                                                 <span key={skill} className="skillBadge">{skill}</span>
                                             ))}
                                         </div>
+                                        <p className="language-skills">KIELITAITO</p>
+                                        <div className="skillBadges">
+                                            {[
+                                                { lang: "Suomi", level: "Äidinkieli" },
+                                                { lang: "Englanti", level: "Sujuva" },
+                                            ].map(({ lang, level }) => (
+                                                <span key={lang} className="skillBadge">
+                                                    {lang} · <span style={{ opacity: 0.6 }}>{level}</span>
+                                                </span>
+                                            ))}
+                                        </div>
                                     </div>
                                     <img className="modalProfilepic" src={modalprofilepic} alt="ModalPic" />
                                 </div>
