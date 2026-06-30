@@ -150,7 +150,15 @@
     flex-wrap: wrap;
     gap: 1.0rem;
     margin-top: 1rem;
-    justify-content: center;
+    
+}
+
+.skillBadges-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.0rem;
+    margin-top: 1rem;
+    
 }
 
 .skillBadge {

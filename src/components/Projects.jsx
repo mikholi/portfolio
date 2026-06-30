@@ -2,6 +2,8 @@ import React from "react"
 import './Projects.css'
 import { FiGithub } from "react-icons/fi";
 import { IoIosLink } from "react-icons/io";
+import { FaYoutube } from "react-icons/fa";
+
 
 
 
@@ -28,7 +30,8 @@ const projects = [
         title: "Exercise App",
         description: "Harjoitussovellus, joka tehtiin koulussa. Sovelluksella voi valita parista treenityypistä ja treenit voi tallentaa localstorageen.",
         github: "https://github.com/mikholi/exercise-app",
-        tech: ["React Native", "Javascript"]
+        tech: ["React Native", "Javascript"],   
+        demo: "https://youtube.com/shorts/s4QFAfFRAU8?feature=share",
     },
 
     {
@@ -36,6 +39,13 @@ const projects = [
         description: "Ryhmätyönä toteutettu mobiilisovellus, jossa käyttäjä voi tallentaa reseptejä sekä laatimaan kauppalistoja.",
         github: "https://github.com/psaavala/reseptipankki",
         tech: ["React Native", "Javascript"]    
+    },
+
+    {
+        title: "App for children",
+        description: "Lapsille suunnattu applikaatio, johon suunnitteilla alle kouluikäisille sopivia pelejä. Tällä hetkellä vielä kesken.",
+        github: "https://github.com/mikholi/children-app",
+        tech: ["React Native"]
     }
 ]
 
@@ -55,7 +65,7 @@ const Projects = () => {
                         </div>
                         <div className="project-links">
                             {project.github && <a href={project.github} target="_blank" rel="noreferrer"> <FiGithub /> GitHub</a>}
-                            {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Demo</a>}
+                            {project.demo && <a href={project.demo} target="_blank" rel="noreferrer"><FaYoutube></FaYoutube>Demo-video sovelluksesta</a>}
                             {project.link && <div className="project-link"><a href={project.link} target="_blank" rel="noreferrer"> <IoIosLink /> Linkki Theseukseen</a></div>}
                         </div>
                     </div>

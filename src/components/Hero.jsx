@@ -56,12 +56,12 @@ const Hero = () => {
                                         </p>
                                         <p className="skillTitle">TAIDOT</p>
                                         <div className="skillBadges">
-                                            {["React", "React Native", "HTML", "CSS", "WordPress"].map(skill => (
+                                            {["React", "React Native", "HTML", "CSS", "WordPress", "Javascript"].map(skill => (
                                                 <span key={skill} className="skillBadge">{skill}</span>
                                             ))}
                                         </div>
                                         <p className="language-skills">KIELITAITO</p>
-                                        <div className="skillBadges">
+                                        <div className="skillBadges-languages">
                                             {[
                                                 { lang: "Suomi", level: "Äidinkieli" },
                                                 { lang: "Englanti", level: "Sujuva" },

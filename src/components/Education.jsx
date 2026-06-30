@@ -4,20 +4,23 @@ import './Education.css'
 
 const education = [
     {
-        title: "Merkonomi, asiakaspalvelu ja markkinointi",
-        school: "Raahen Porvari- ja kauppakoulu",
-        graduation: "2007 - 2010",
+        title: "Tradenomi, tietojenkäsittely",
+        school: "Oulun Ammattikorkeakoulu",
+        graduation: "2023 - nykyhetki",
     },
+
     {
         title: "Varastonhoitaja, logistiikan perustutkinto",
         school: "OSAO, Kempele",
         graduation: "2020 - 2021",
     },
     {
-        title: "Tradenomi, tietojenkäsittely",
-        school: "Oulun Ammattikorkeakoulu",
-        graduation: "2023 - nykyhetki",
+        title: "Merkonomi, asiakaspalvelu ja markkinointi",
+        school: "Raahen Porvari- ja kauppakoulu",
+        graduation: "2007 - 2010",
     },
+    
+    
 ]
 
 
