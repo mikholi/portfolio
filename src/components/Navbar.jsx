@@ -11,6 +11,7 @@ import { MdContactPhone } from "react-icons/md";
 const Navbar = () => {
 
     const [scrolled, setScrolled] = useState(false)
+    const [menuOpen, setMenuOpen] =useState(false)
 
     useEffect(() => {
         const handleScroll = () => setScrolled(window.scrollY > 50)
@@ -18,17 +19,30 @@ const Navbar = () => {
         return () => window.removeEventListener('scroll', handleScroll)
     }, [])
 
+    const closeMenu = () => setMenuOpen(false)
+
     return(
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
             <div className={`logo ${scrolled ? 'scrolled' : ''}`}>MK</div>
-            <div className={`navbar-links ${scrolled ? 'scrolled' : ''}`}>
-                <a href="#hero"><PiFinnTheHumanFill />Minä</a>
-                <a href="#education"><IoIosSchool />Koulutus</a>
-                <a href="#jobs"><PiReadCvLogoLight />CV</a>
-                <a href="#projects"><SiGithubcopilot />Projektit</a>
-                <a href="#contact"><MdContactPhone />Ota yhteyttä</a>
+
+            <button
+                className={`hamburger ${menuOpen ? 'open' : ''} ${scrolled ? 'scrolled' : ''}`}
+                onClick={() => setMenuOpen(!menuOpen)}
+                aria-label="Valikko"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div className={`navbar-links ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'mobile-open' : ''}`}>
+                <a href="#hero" onClick={closeMenu}><PiFinnTheHumanFill />Minä</a>
+                <a href="#education" onClick={closeMenu}><IoIosSchool />Koulutus</a>
+                <a href="#jobs" onClick={closeMenu}><PiReadCvLogoLight />CV</a>
+                <a href="#projects" onClick={closeMenu}><SiGithubcopilot />Projektit</a>
+                <a href="#contact" onClick={closeMenu}><MdContactPhone />Ota yhteyttä</a>
             </div>
         </nav>
+
     )
 }
 
