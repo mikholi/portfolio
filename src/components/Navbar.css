@@ -81,7 +81,11 @@
 }
 
 .hamburger.scrolled span {
-    background: white;
+    background: black;
+}
+
+.hamburger.open span {
+    background: black;
 }
 
 /* X-animaatio kun valikko auki */
