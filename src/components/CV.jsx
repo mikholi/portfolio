@@ -10,7 +10,7 @@ const jobs = [
     {
         logo: peztime,
         title: "Harjoittelija",
-        time: "syyskuu-lokakuu 2026",
+        time: "syyskuu-lokakuu 2025",
         description: "Ensimmäisessä ammattikorkeakoulun harjoittelussa pääsin tutustumaan mobiilisovelluksen manuaalitestaukseen sekä perehtymään Flutterin alkeisiin.",
         skills: [""]
     },
