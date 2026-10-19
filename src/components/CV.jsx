@@ -3,8 +3,19 @@ import './CV.css'
 import arina from '../assets/arina.png'
 import valio from '../assets/valio.png'
 import peztime from '../assets/peztime-logo.svg'
+import wisemaster from '../assets/wisemaster.png'
 
 const jobs = [
+
+    {
+
+        logo: wisemaster,
+        title: "Harjoittelija",
+        time: "syyskuu 2026 - ",
+        description: "Manuaali- ja mobiilitestaus.",
+        skills:  [""]
+
+    },
     
     
     {
@@ -17,18 +28,22 @@ const jobs = [
     {
         logo: valio,
         title: "Logistiikkatyöntekijä",
-        time: "2021-nykyheti",
-        description: "Aloitin Valiolla saapuvan tavaran varastolla kesätyöläisenä jonka jälkeen siirryin jakeluvarastolla. Työkuvaan kuului saapuvan tavaran vastaanotto ja sen kirjaaminen taustajärjestelmään. Opin tuona aikana SAP-ohjelmiston perusteet. Tämän jälkeen olen työskennellyt jakeluvarastolla, joka on ääniohjattua puhekeräilyä.",
-        skills:["   "]
+        time: "2021-elokuu 2026",
+        description: "Aloitin Valiolla saapuvan tavaran varastolla kesätuuraajana. Työkuvaani kuuluivat saapuvan tavaran vastaanotto ja sen kirjaaminen taustajärjestelmään. Opin tuona aikana SAP-ohjelmiston perusteet. Tämän jälkeen olen työskennellyt jakeluvarastolla, joka on ääniohjattua puhekeräilyä.",
+        skills:[""]
     },
 
     {
         logo: arina,
         title:"Myyjä",
         time: "2008-2021",
-        description:"Työskentelin Osuuskauppa Arinan kahdessa hypermarketissa, Raahe ja Kempeleessä. Vuosien varrella työskentelin kassalla, päivittäis- ja käyttötavaraosastoilla. Tämän lisäksi tein varastomiehen tuurauksia ja viimeiset vuodet toimin myyjävahtimestarina.",
+        description:"Työskentelin Osuuskauppa Arinan kahdessa hypermarketissa, Raahessa ja Kempeleessä. Vuosien varrella työskentelin kassalla, päivittäis- ja käyttötavaraosastoilla. Toimin myös varastomiehenä ja myyjävahtimestarina.",
         skills:[""]
     },
+
+    
+    
+    
 ]
 
 

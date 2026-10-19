@@ -20,14 +20,14 @@
 
 .jobs-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(300px, 1fr));
+    grid-template-columns: repeat(1, minmax(300px, 1fr));
     gap: 2rem;
 }
 
 .jobs-card:last-child {
     grid-column: 1 / -1;
     justify-self: center;
-    width: calc(50% - 1rem);
+    
 }
 
 .jobs-card {

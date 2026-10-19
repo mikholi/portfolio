@@ -17,7 +17,7 @@ function ContactForm() {
   return (
     <div className="contact-div" id="contact">
       <h2 className="contact-title">OTA YHTEYTTÄ</h2>
-      <p className="contact-subtitle">Jos Teillä olisi tarjota sopivaa ammattiharjoittelupaikkaa, ota yhteyttä allaolevalla lomakkeella! </p>
+      
 
       <form className="contact-form" onSubmit={handleSubmit}>
         <label htmlFor="email">
