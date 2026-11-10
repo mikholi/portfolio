@@ -17,6 +17,12 @@ const projects = [
         tech: ["React", "CSS"]
 
     },
+    {
+        title: "Mythus Aeternus",
+        description: "Tekoäly-bändin nettisivut. Biisit ovat tehty Suno-tekoälypalvelulla, lyriikat olen kirjoittanut itse.",
+        link: "https://mythusaeternus.vercel.app",
+        tech: ["React, CSS"]
+    },
 
     {
         title: "Opinnäytetyö",
@@ -66,7 +72,7 @@ const Projects = () => {
                         <div className="project-links">
                             {project.github && <a href={project.github} target="_blank" rel="noreferrer"> <FiGithub /> GitHub</a>}
                             {project.demo && <a href={project.demo} target="_blank" rel="noreferrer"><FaYoutube></FaYoutube>Demo-video sovelluksesta</a>}
-                            {project.link && <div className="project-link"><a href={project.link} target="_blank" rel="noreferrer"> <IoIosLink /> Linkki Theseukseen</a></div>}
+                            {project.link && <div className="project-link"><a href={project.link} target="_blank" rel="noreferrer"> <IoIosLink /> Linkki</a></div>}
                         </div>
                     </div>
                 ))}
