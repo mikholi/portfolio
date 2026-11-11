@@ -51,8 +51,8 @@ const Hero = () => {
                                     <div className="modalLeft">
                                         <p className="modalText">
                                             Opiskelen tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä suoritan ammattiharjoittelua Wisemasterilla,
-                                            jossa työtehtäviini kuuluvat manuaali- ja mobiilitestaaminen. Valmis joulukuussa 2026. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
-                                            ja työni valmistui keväällä 2026. Olen kiinnostunut front-end developerin työtehtävistä ja kartoittamaan lisää kokemusta ja tietämystä harjoittelun kautta.
+                                            jossa työtehtäviini kuuluvat manuaali- ja mobiilitestaaminen. Valmistun joulukuussa 2026. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
+                                            ja työni valmistui keväällä 2026.
                                         </p>
                                         <p className="skillTitle">TAIDOT</p>
                                         <div className="skillBadges">
