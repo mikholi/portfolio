@@ -21,7 +21,7 @@ const projects = [
         title: "Mythus Aeternus",
         description: "Tekoäly-bändin nettisivut. Biisit ovat tehty Suno-tekoälypalvelulla, lyriikat olen kirjoittanut itse.",
         link: "https://mythusaeternus.vercel.app",
-        tech: ["React, CSS"]
+        tech: ["React", "CSS"]
     },
 
     {
