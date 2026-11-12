@@ -50,10 +50,11 @@ const Hero = () => {
                                 <div className="modalContent">
                                     <div className="modalLeft">
                                         <p className="modalText">
-                                            Opiskelen tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä suoritan ammattiharjoittelua Wisemasterilla,
-                                            jossa työtehtäviini kuuluvat manuaali- ja mobiilitestaaminen. Valmistun joulukuussa 2026. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
+                                            <b>Opiskelen</b> tällä hetkellä kolmatta vuotta tietojenkäsittelyn tradenomiksi Oulun Ammattikorkeakoulussa. Tällä hetkellä suoritan ammattiharjoittelua Wisemasterilla,
+                                            jossa työtehtäviini kuuluvat manuaali- ja mobiilitestaaminen. <b>Valmistun</b> joulukuussa 2026. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
                                             ja työni valmistui keväällä 2026.
                                         </p>
+                                        <p><b>Vapaa-ajallani</b> harrastan lukemista, lenkkeilyä, Pleikkarin pelaamista, musiikin kuuntelua ja kirjoittamista. Viime aikoina olen innostunut Suno-tekoälyllä "tekemään" biisejä. Sanoittelen biisejä ja annan tekoälyn hoitaa loput. Joitakin näistä tuotoksista löytyy myös näiltä sivuilta. </p>
                                         <p className="skillTitle">TAIDOT</p>
                                         <div className="skillBadges">
                                             {["React", "React Native", "HTML", "CSS", "WordPress", "Javascript"].map(skill => (
