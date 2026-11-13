@@ -19,8 +19,8 @@ const App = () => {
         <CV />
         <Education />
         <Projects />
-        <ContactForm />
         <Musicplayer />
+        <ContactForm />
         <Footer />
       </div>
     </>

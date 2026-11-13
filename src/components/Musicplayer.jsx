@@ -1,41 +1,24 @@
-import { useRef, useState } from "react";
-import { FaPlay, FaPause } from "react-icons/fa";
-import redletterIMG from "../assets/redletter.png";
-import redletterdaym4a from "../assets/songs/redletterday.m4a";
-import "./Musicplayer.css";
-
-
-const track = {
-    title: "Red Letter Day",
-    artist: "Missourin Vuori",
-    artwork: redletterIMG,
-    src: redletterdaym4a,
-};
-
-export default function Musicplayer() {
-    const audioRef = useRef(null);
-    const [playing, setPlaying] = useState(false);
-
-
-    const toggle = () => {
-        if (playing) audioRef.current.pause();
-        else audioRef.current.play();
-        setPlaying(!playing);
-    };
+import { useState } from "react";
+import './Musicplayer.css'
+import MusicplayerModal from "./MusicplayerModal";
 
 
 
-return (
-    <div className="musicPlayer">
-        <img src={track.artwork} alt={track.title} />
-        <div>
-            <p className="trackTitle">{track.title}</p>
-            <p className="trackArtist">{track.artist}</p>
+const Musicplayer = () =>{
+
+    const [open, setOpen] =useState(false)
+
+    return (
+        <div className="musicplayer-div" id="musicplayer">
+            <div className="musicplayer-title">AI-biisejä</div>
+        <button className="modalButton" onClick={() => setOpen(true)}>KLIKKAA PLAYER AUKI</button>
+
+        {open && <MusicplayerModal onClose={() => setOpen(false)} />}
         </div>
-        <button onClick={toggle}>{playing ? <FaPause /> : <FaPlay />}</button>
-        <audio ref={audioRef} src={track.src} onEnded={() => setPlaying(false)} />
-    </div>
-)
-
-
+    )
 }
+
+
+
+
+export default Musicplayer
