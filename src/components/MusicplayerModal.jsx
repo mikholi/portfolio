@@ -1,5 +1,5 @@
-import { useRef, useState } from "react";
-import { FaPlay, FaPause } from "react-icons/fa";
+import { useRef, useState, useEffect } from "react";
+import { FaPlay, FaPause, FaStepBackward, FaStepForward } from "react-icons/fa";
 import redletterIMG from "../assets/redletter.png";
 import aquamarine_img from "../assets/aquamarine_img.png"
 import maksamakkara_img from "../assets/maksamakkara_img.png"
@@ -34,6 +34,18 @@ export default function MusicplayerModal({ onClose}) {
         setPlaying(!playing);
     };
 
+    const next = () => {
+        setCurrent((current + 1) % track.length);
+    };
+
+    const prev = () => {
+        setCurrent((current -1 + track.length) % track.length);
+    };
+
+    useEffect(() => {
+        if (playing) audioRef.current.play();
+    }, [current]);
+
 
 
 return (
@@ -41,12 +53,23 @@ return (
 
         <div className="musicPlayer" onClick={(e) => e.stopPropagation()}>
             <button className="closeBtn" onClick={onClose}>X</button>
-            <img src={track.artwork} alt={track.title} />
-            <div>
-                <p className="trackTitle">{track.title}</p>
-                <p className="trackArtist">{track.artist}</p>
+            <ul className="playlist">playlist</ul>
+        <div className="player">
+            <img className="artwork" src={song.artwork} alt={song.title} />
+
+            <div className="trackInfo">
+                <p className="trackTitle">{song.title}</p>
+                <p className="trackArtist">{song.artist}</p>
             </div>
-            <button onClick={toggle}>{playing ? <FaPause /> : <FaPlay />}</button>
+
+            <div className="controls">
+                <button onClick={prev}><FaStepBackward /></button>
+                <button className="playBtn" onClick={toggle}>
+                    {playing ? <FaPause /> : <FaPlay />}
+                </button>
+                <button onClick={next}><FaStepForward /></button>
+            </div>
+        </div>
             <audio ref={audioRef} src={track.src} onEnded={() => setPlaying(false)} />
         </div>
   </div>
