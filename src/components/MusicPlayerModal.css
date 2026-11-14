@@ -48,3 +48,25 @@
 
 
 
+.artwork {
+    border-color: black;
+    border-radius: 12px;
+}
+
+.trackInfo {
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+}
+
+.playlist {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+
+.controls .playBtn {
+    font-size: 15px;
+}
+

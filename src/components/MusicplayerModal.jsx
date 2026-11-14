@@ -68,9 +68,10 @@ return (
                     {playing ? <FaPause /> : <FaPlay />}
                 </button>
                 <button onClick={next}><FaStepForward /></button>
+                <audio ref={audioRef} src={song.src} onEnded={() => setPlaying(false)} />
             </div>
         </div>
-            <audio ref={audioRef} src={track.src} onEnded={() => setPlaying(false)} />
+            
         </div>
   </div>
 )
