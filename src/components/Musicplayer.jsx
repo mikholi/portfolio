@@ -11,7 +11,7 @@ const Musicplayer = () =>{
     return (
         <div className="musicplayer-div" id="musicplayer">
             <div className="musicplayer-title">AI-biisejä</div>
-        <button className="modalButton" onClick={() => setOpen(true)}>KLIKKAA PLAYER AUKI</button>
+        <button className="MusicmodalButton" onClick={() => setOpen(true)}>KLIKKAA PLAYER AUKI</button>
 
         {open && <MusicplayerModal onClose={() => setOpen(false)} />}
         </div>
