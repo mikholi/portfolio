@@ -1,16 +1,20 @@
 import { useRef, useState } from "react";
 import { FaPlay, FaPause } from "react-icons/fa";
 import redletterIMG from "../assets/redletter.png";
+import aquamarine_img from "../assets/aquamarine_img.png"
+import maksamakkara_img from "../assets/maksamakkara_img.png"
+import punajuuri_img from "../assets/punajuurisalaatti_img.png"
+import aquamarine from "../assets/songs/aquamarine.mp3"
+import maksamakkara from "../assets/songs/maksamakkara.mp3"
+import salaatinkaiho from "../assets/songs/salaatinkaiho.m4a"
 import redletterdaym4a from "../assets/songs/redletterday.m4a";
 import "./Musicplayer.css";
 
 
-const track = {
-    title: "Red Letter Day",
-    artist: "Missourin Vuori",
-    artwork: redletterIMG,
-    src: redletterdaym4a,
-};
+const tracks = [
+
+    
+]
 
 export default function MusicplayerModal({ onClose}) {
     const audioRef = useRef(null);
