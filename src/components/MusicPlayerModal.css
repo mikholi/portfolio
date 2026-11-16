@@ -11,9 +11,9 @@
 .musicPlayer {
   
     background-color: white;
-    width: 800px;
+    width: 900px;
     max-width: 90vw;
-    max-height: 80vh;
+    max-height: 100vh;
     overflow-y: auto;
     position: fixed;
     top: 50%;
@@ -51,6 +51,7 @@
 .artwork {
     border-color: black;
     border-radius: 12px;
+    width: 70%;
 }
 
 .trackInfo {
@@ -69,4 +70,3 @@
 .controls .playBtn {
     font-size: 15px;
 }
-
