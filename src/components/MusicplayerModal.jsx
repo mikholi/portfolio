@@ -27,6 +27,7 @@ export default function MusicplayerModal({ onClose}) {
     const audioRef = useRef(null);
     const [playing, setPlaying] = useState(false);
     const [current, setCurrent] = useState(0);
+    const [tab, setTab] = useState("playlist")
 
     const song = track[current];
 
@@ -44,6 +45,11 @@ export default function MusicplayerModal({ onClose}) {
     const prev = () => {
         setCurrent((current -1 + track.length) % track.length);
     };
+
+    const selectTrack = (index) => {
+        setCurrent(index)
+        setPlaying(true)    
+    }
 
     useEffect(() => {
         if (playing) audioRef.current.play();
@@ -74,7 +80,17 @@ return (
             </div>
         </div>
         <div className="sidePanel">
-                <ul className="playlist">playlist</ul>
+                <ul className="playlist">
+                    {track.map((t, index) => (
+                        <li key={t.id} onClick={() => selectTrack(index)} >
+                            <img className="playlist-artwork" src={t.artwork} />
+                            <div>
+                            <p className="playlist-title">{t.title}</p>
+                            <p className="playlist-artist">{t.artist}</p>
+                            </div>
+                        </li>
+                    ))}
+                </ul>
             </div>
             
         </div>

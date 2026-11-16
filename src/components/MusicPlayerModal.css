@@ -70,3 +70,26 @@
 .controls .playBtn {
     font-size: 15px;
 }
+
+
+.playlist {
+    padding: 0;
+    margin: 0;
+}
+
+.playlist li {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.playlist-artwork {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+}
+
+.playlist-title {
+    font-weight: bold; 
+}
