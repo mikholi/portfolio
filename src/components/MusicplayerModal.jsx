@@ -10,6 +10,10 @@ import maksamakkara from "../assets/songs/maksamakkara.mp3"
 import salaatinkaiho from "../assets/songs/salaatinkaiho.m4a"
 import redletterdaym4a from "../assets/songs/redletterday.m4a";
 import creationscrown from "../assets/songs/creationscrown.m4a";
+import knightanddragon_img from "../assets/knightdragon_img.png";
+import knightanddragon from "../assets/songs/knightanddragon.mp3";
+import pixelatedlegends_img from "../assets/pixelatedlegends_img.png"
+import pixelatedlegends from "../assets/songs/pixelatedlegends.mp3"
 import "./MusicPlayerModal.css";
 
 
@@ -19,6 +23,8 @@ const track = [
     {id: 3, title: "Maksamakkara", artist: "Missourin Vuori", artwork: maksamakkara_img, src: maksamakkara, lyrics:"..."},
     {id: 4, title: "Aquamarine", artist: "Missourin Vuori", artwork: aquamarine_img, src: aquamarine, lyrics:"..."},
     {id: 5, title: "Creation's Crown", artist: "Missourin Vuori",artwork: creationscrown_img, src: creationscrown, lyrics:"..."},
+    {id: 6, title: "Knight and Dragon", artist: "Missourin Vuori", artwork: knightanddragon_img, src: knightanddragon, lyrics:"..."},
+    {id: 7, title: "Pixelated Legends", artist: "Missourin Vuori", artwork: pixelatedlegends_img, src: pixelatedlegends, lyrics:"..."},
 ]
 
 
@@ -47,6 +53,10 @@ export default function MusicplayerModal({ onClose}) {
     };
 
     const selectTrack = (index) => {
+        if (index === current) {
+            toggle();
+            return;
+        }
         setCurrent(index)
         setPlaying(true)    
     }
