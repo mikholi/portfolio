@@ -82,7 +82,7 @@ return (
         <div className="sidePanel">
                 <ul className="playlist">
                     {track.map((t, index) => (
-                        <li key={t.id} onClick={() => selectTrack(index)} >
+                        <li key={t.id} className={index === current ? "active" : ""} onClick={() => selectTrack(index)} >
                             <img className="playlist-artwork" src={t.artwork} />
                             <div>
                             <p className="playlist-title">{t.title}</p>
