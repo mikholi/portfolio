@@ -341,7 +341,11 @@ The journey’s long but never ends`
 
 export const aquamarinelyrics =
 
-`Through the years, that were in vain
+
+`
+[Verse]
+
+Through the years, that were in vain
 Filled with tears, darkness and pain
 Leaving behind tracks, that looked like maze
 An aura of beauty appeared from the mist
@@ -355,6 +359,8 @@ Eyes color of aquamarine
 Sense of warmth that melt the walls I built
 And the light pour in
 
+[Chorus]
+
 You are my dawn after endless night
 My quiet truth my guiding light
 With you breath with you I'm whole
@@ -364,3 +370,43 @@ So hold my hand don't let it fall
 In this life you're my all in all
 And when tomorrow's starts anew
 My heart's will wake still loving you`
+
+
+export const vanhamieslyrics = 
+
+`
+[Verse 1]
+
+Yksinäisyys mua piinaa
+Toivois että ois ees viinaa
+Mut en mä kirkkaita juo
+Ei mahan toiminta sitä mulle suo
+Kaljaa olis kaappi täynnä
+Avaanko yhden
+Tiedä häntä
+
+[Pre chorus]
+
+Hampaat harjaan
+Naaman pesen
+Uus ryppy tullu
+Taas itkeskelen
+
+[Chorus]
+
+Vanha ja ryppyinen mies mä olen
+Karvat kasvaa paikkoihin
+Mihin niiden tiennyt kasvavan en
+Parta harmaantuu hiusraja pakenee
+Syy siihen on iän tuoman rappeuden
+
+[Saxofone solo]
+
+[Chorus]
+
+Vanha ja ryppyinen mies mä olen
+Karvat kasvaa paikkoihin
+Mihin niiden tiennyt kasvavan en
+Parta harmaantuu hiusraja pakenee
+Syy siihen on iän tuoman rappeuden`
+

@@ -14,8 +14,10 @@ import knightanddragon_img from "../assets/knightdragon_img.png";
 import knightanddragon from "../assets/songs/knightanddragon.mp3";
 import pixelatedlegends_img from "../assets/pixelatedlegends_img.png"
 import pixelatedlegends from "../assets/songs/pixelatedlegends.mp3"
+import vanhamies_img from "../assets/vanhamies_img.png"
+import vanhamies from "../assets/songs/vanhamies.mp3"
 import "./MusicPlayerModal.css";
-import { aquamarinelyrics, creationscrownlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics } from "../data/lyrics";
+import { aquamarinelyrics, creationscrownlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics, vanhamieslyrics } from "../data/lyrics";
 
 
 const track = [
@@ -26,6 +28,7 @@ const track = [
     {id: 5, title: "Creation's Crown", artist: "Missourin Vuori",artwork: creationscrown_img, src: creationscrown, lyrics: creationscrownlyrics },
     {id: 6, title: "Knight and Dragon", artist: "Missourin Vuori", artwork: knightanddragon_img, src: knightanddragon, lyrics: knightanddragonlyrics},
     {id: 7, title: "Pixelated Legends", artist: "Missourin Vuori", artwork: pixelatedlegends_img, src: pixelatedlegends, lyrics: pixelatedlegenslyrics},
+    {id: 8, title: "Vanha Mies", artist: "Missourin Vuori", artwork: vanhamies_img, src: vanhamies, lyrics: vanhamieslyrics},
 ]
 
 
