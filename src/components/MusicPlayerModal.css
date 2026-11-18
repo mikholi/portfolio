@@ -1,0 +1,182 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;                         
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;                    
+}
+
+.musicPlayer {
+  
+    background:white;
+    width: 700px;
+    max-width: 90vw;
+    height: 500px;
+    max-height: 90vh;
+    box-sizing: border-box;
+    position: relative;
+    padding: 2rem;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2rem;
+}
+
+
+.closeBtn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: var(--accent);
+    border: 1px solid rgba(100, 255, 218, 0.15);
+    border-radius: 8px;
+    color: var(--bg-primary);
+    font-family: 'Poppins', system-ui, sans-serif;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    cursor: pointer;
+    box-shadow: 0px 2px 8px rgba(100, 255, 218, 0.3);
+    transition: background-color 0.2s ease;
+}
+
+
+
+.artwork {
+    border-color: black;
+    border-radius: 12px;
+    width: 70%;
+}
+
+.trackInfo {
+    font-weight: bold;
+    font-size: 20px;
+    color: black;
+    
+}
+
+
+.sidePanel {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.tabs {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 8px;
+    background: aliceblue;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    background: var(--accent);
+    color: var(--bg-primary);
+}
+
+.lyrics {
+    flex: 1;
+    overflow-y: auto;
+    white-space: pre-line;
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 12px;
+    color: black;
+    scrollbar-color: var(--accent) transparent;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 1rem;
+    width: 70%;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+    color: black;
+    transition: transform 0.15s ease;
+}
+
+.controls button:hover {
+    transform: scale(1.1);
+}
+
+.controls button:active {
+    transform: scale(0.95);
+}
+
+.controls .playBtn {
+    width: 56px;
+    height: 56px;
+    background: var(--accent);
+    color: var(--bg-primary);
+    font-size: 20px;
+}
+
+
+
+
+.playlist {
+    padding: 10px;
+    margin: 0;
+    background-color: aliceblue;
+    border-radius: 12px;
+    color: black;
+    overflow-y: auto;
+    flex: 1;
+    box-sizing: border-box;
+    scrollbar-color: var(--accent) transparent;
+}
+
+.playlist li {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+    gap: 0.75rem;
+    border-radius: 12px;
+    
+    
+}
+
+.playlist-artwork {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.playlist-title {
+    font-weight: bold; 
+    
+}
+
+.playlist li.active {
+    background-color: var(--accent);
+    border-left: 3px solid var(--accent);
+    border-bottom: 3px solid var(--accent);
+    
+}
