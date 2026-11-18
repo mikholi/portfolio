@@ -14,6 +14,9 @@ const Musicplayer = () =>{
         <button className="MusicmodalButton" onClick={() => setOpen(true)}>KLIKKAA PLAYER AUKI</button>
 
         {open && <MusicplayerModal onClose={() => setOpen(false)} />}
+            <div className="musicplayer-text">
+                Biisit ovat tehty <a href="http://www.suno.com">Sunon AI-musiikkipalvelulla. Lyriikat olen kirjoittanut itse mutta ja promptien avulla tekoäly on toteuttanut biisit. Tämä on tällainen harrastus mitä vapaa-ajallani teen, aivan omaksi ilokseni. Lyriikoiden aiheet vaihtelevat, kirjoitan mitä milloinkin mieleeni tulee. 🐵</a>
+            </div>
         </div>
     )
 }

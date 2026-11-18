@@ -15,16 +15,17 @@ import knightanddragon from "../assets/songs/knightanddragon.mp3";
 import pixelatedlegends_img from "../assets/pixelatedlegends_img.png"
 import pixelatedlegends from "../assets/songs/pixelatedlegends.mp3"
 import "./MusicPlayerModal.css";
+import { aquamarinelyrics, creationscrownlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics } from "../data/lyrics";
 
 
 const track = [
-    {id: 1, title: "Red Letter Day", artist: "Missourin Vuori", artwork: redletterIMG, src: redletterdaym4a, lyrics:"..."},
-    {id: 2, title: "Salaatin Kaiho", artist: "Missourin Vuori", artwork: punajuuri_img, src: salaatinkaiho, lyrics:"..."},
-    {id: 3, title: "Maksamakkara", artist: "Missourin Vuori", artwork: maksamakkara_img, src: maksamakkara, lyrics:"..."},
-    {id: 4, title: "Aquamarine", artist: "Missourin Vuori", artwork: aquamarine_img, src: aquamarine, lyrics:"..."},
-    {id: 5, title: "Creation's Crown", artist: "Missourin Vuori",artwork: creationscrown_img, src: creationscrown, lyrics:"..."},
-    {id: 6, title: "Knight and Dragon", artist: "Missourin Vuori", artwork: knightanddragon_img, src: knightanddragon, lyrics:"..."},
-    {id: 7, title: "Pixelated Legends", artist: "Missourin Vuori", artwork: pixelatedlegends_img, src: pixelatedlegends, lyrics:"..."},
+    {id: 1, title: "Red Letter Day", artist: "Missourin Vuori", artwork: redletterIMG, src: redletterdaym4a, lyrics: redLetterDay},
+    {id: 2, title: "Salaatin Kaiho", artist: "Missourin Vuori", artwork: punajuuri_img, src: salaatinkaiho, lyrics: salaatinkaiholyrics },
+    {id: 3, title: "Maksamakkara", artist: "Missourin Vuori", artwork: maksamakkara_img, src: maksamakkara, lyrics: maksamakkaralyrics },
+    {id: 4, title: "Aquamarine", artist: "Missourin Vuori", artwork: aquamarine_img, src: aquamarine, lyrics: aquamarinelyrics},
+    {id: 5, title: "Creation's Crown", artist: "Missourin Vuori",artwork: creationscrown_img, src: creationscrown, lyrics: creationscrownlyrics },
+    {id: 6, title: "Knight and Dragon", artist: "Missourin Vuori", artwork: knightanddragon_img, src: knightanddragon, lyrics: knightanddragonlyrics},
+    {id: 7, title: "Pixelated Legends", artist: "Missourin Vuori", artwork: pixelatedlegends_img, src: pixelatedlegends, lyrics: pixelatedlegenslyrics},
 ]
 
 
@@ -90,6 +91,11 @@ return (
             </div>
         </div>
         <div className="sidePanel">
+            <div className="tabs">
+                <button className={tab === "playlist" ? "active" : ""} onClick={() => setTab("playlist")}>Soittolista</button>
+                <button className={tab === "lyrics" ? "active" : ""} onClick={() => setTab("lyrics")}>Lyriikat</button>
+            </div>
+            {tab === "playlist" ? (
                 <ul className="playlist">
                     {track.map((t, index) => (
                         <li key={t.id} className={index === current ? "active" : ""} onClick={() => selectTrack(index)} >
@@ -101,6 +107,9 @@ return (
                         </li>
                     ))}
                 </ul>
+            ) : (
+                <div className="lyrics">{song.lyrics}</div>
+            )}
             </div>
             
         </div>
