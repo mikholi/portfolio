@@ -400,7 +400,6 @@ Mihin niiden tiennyt kasvavan en
 Parta harmaantuu hiusraja pakenee
 Syy siihen on iän tuoman rappeuden
 
-[Saxofone solo]
 
 [Chorus]
 
