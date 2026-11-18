@@ -111,7 +111,7 @@ Leipäpussin aukaisen taas jälleen koen sen
 koostumuksen samettisen
 
 Kolmesataa grammaa pelkkää hyvää
-tää rakkaus maksamkkaraan on jotain syvää
+tää rakkaus maksamakkaraan on jotain syvää
 sua leivän pääälle levitän 
 niin tänkin päivän selätän
 on tää tunne jotain sanatonta vaan
@@ -128,7 +128,7 @@ Leipäpussin aukaisen taas jälleen koen sen
 koostumuksen samettisen
 
 Kolmesataa grammaa pelkkää hyvää
-tää rakkaus maksamkkaraan on jotain syvää
+tää rakkaus maksamakkaraan on jotain syvää
 sua leivän pääälle levitän 
 niin tänkin päivän selätän
 on tää tunne jotain sanatonta vaan
@@ -142,7 +142,7 @@ Leipäpussin aukaisen taas jälleen koen sen
 koostumuksen samettisen
 
 Kolmesataa grammaa pelkkää hyvää
-tää rakkaus maksamkkaraan on jotain syvää
+tää rakkaus maksamakkaraan on jotain syvää
 sua leivän pääälle levitän 
 niin tänkin päivän selätän
 on tää tunne jotain sanatonta vaan`
@@ -355,7 +355,7 @@ Eyes color of aquamarine
 Sense of warmth that melt the walls I built
 And the light pour in
 
-You are dawn after endless night
+You are my dawn after endless night
 My quiet truth my guiding light
 With you breath with you I'm whole
 Forever yours in heart and soul
