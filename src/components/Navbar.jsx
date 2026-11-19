@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react"
+import { useEffect, useState } from "react"
 import './Navbar.css'
 import { IoIosSchool } from "react-icons/io";
 import { PiFinnTheHumanFill } from "react-icons/pi";

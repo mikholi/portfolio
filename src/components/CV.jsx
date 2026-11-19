@@ -1,4 +1,3 @@
-import React from "react"
 import './CV.css'
 import arina from '../assets/arina.png'
 import valio from '../assets/valio.png'

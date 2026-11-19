@@ -173,7 +173,7 @@ Humankind’s hatred fueled the ultimate sacrifice
 Greed poisoned men’s souls
 Their memories scattered to the winds
 
-[Spoken words - old man voice]
+
 
 Look into the skies
 Stars dim one by one

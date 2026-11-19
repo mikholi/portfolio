@@ -67,7 +67,7 @@ export default function MusicplayerModal({ onClose}) {
 
     useEffect(() => {
         if (playing) audioRef.current.play();
-    }, [current]);
+    }, [current, playing]);
 
 
 

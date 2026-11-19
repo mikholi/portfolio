@@ -1,6 +1,5 @@
-import React, { useState } from "react"
+import { useState } from "react"
 import { TypeAnimation } from "react-type-animation"
-import Stars from "./Stars"
 import profilepic from "../assets/profilepic.jpeg"
 import modalprofilepic from "../assets/modalprofilepic.jpeg"
 import './Hero.css'

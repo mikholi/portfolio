@@ -11,10 +11,10 @@
 .musicPlayer {
   
     background:white;
-    width: 700px;
+    width: 800px;
     max-width: 90vw;
-    height: 500px;
-    max-height: 90vh;
+    height: 600px;
+    max-height: 80vh;
     box-sizing: border-box;
     position: relative;
     padding: 2rem;
@@ -47,7 +47,7 @@
 .artwork {
     border-color: black;
     border-radius: 12px;
-    width: 70%;
+    width: 90%;
 }
 
 .trackInfo {
@@ -103,7 +103,7 @@
     align-items: center;
     gap: 12px;
     margin-top: 1rem;
-    width: 70%;
+    width: 90%;
 }
 
 .controls button {
@@ -163,8 +163,8 @@
 }
 
 .playlist-artwork {
-    width: 48px;
-    height: 48px;
+    width: 64px;
+    height: 64px;
     object-fit: cover;
     border-radius: 12px;
 }

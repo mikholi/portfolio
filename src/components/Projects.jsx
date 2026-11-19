@@ -1,4 +1,3 @@
-import React from "react"
 import './Projects.css'
 import { FiGithub } from "react-icons/fi";
 import { IoIosLink } from "react-icons/io";
