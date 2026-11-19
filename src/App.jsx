@@ -6,7 +6,6 @@ import Projects from "./components/Projects"
 import Footer from "./components/Footer"
 import Stars from "./components/Stars"
 import Education from "./components/Education"
-import ContactForm from "./components/ContactForm"
 import Musicplayer from "./components/Musicplayer"
 
 const App = () => {
@@ -20,7 +19,6 @@ const App = () => {
         <Education />
         <Projects />
         <Musicplayer />
-        <ContactForm />
         <Footer />
       </div>
     </>

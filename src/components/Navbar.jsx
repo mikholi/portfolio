@@ -4,7 +4,6 @@ import { IoIosSchool } from "react-icons/io";
 import { PiFinnTheHumanFill } from "react-icons/pi";
 import { PiReadCvLogoLight } from "react-icons/pi";
 import { SiGithubcopilot } from "react-icons/si";
-import { MdContactPhone } from "react-icons/md";
 import { FaMusic} from "react-icons/fa";
 
 
@@ -41,7 +40,6 @@ const Navbar = () => {
                 <a href="#jobs" onClick={closeMenu}><PiReadCvLogoLight />CV</a>
                 <a href="#projects" onClick={closeMenu}><SiGithubcopilot />Projektit</a>
                 <a href="#musicplayer" onClick={closeMenu}><FaMusic />AI-biisit</a>
-                <a href="#contact" onClick={closeMenu}><MdContactPhone />Ota yhteyttä</a>
             </div>
         </nav>
 
