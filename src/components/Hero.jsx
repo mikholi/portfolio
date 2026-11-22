@@ -53,7 +53,7 @@ const Hero = () => {
                                             jossa työtehtäviini kuuluvat manuaali- ja mobiilitestaaminen. <b>Valmistun</b> joulukuussa 2026. Opinnäytetyöni käsitteli mobiilisovelluksen kehittämistä vibe-koodauksella,
                                             ja työni valmistui keväällä 2026.
                                         </p>
-                                        <p><b>Vapaa-ajallani</b> harrastan lukemista, lenkkeilyä, Pleikkarin pelaamista, musiikin kuuntelua ja kirjoittamista. Viime aikoina olen innostunut Suno-tekoälyllä "tekemään" biisejä. Sanoittelen biisejä ja annan tekoälyn hoitaa loput. Joitakin näistä tuotoksista löytyy myös näiltä sivuilta. </p>
+                                        <p><b>Vapaa-ajallani</b> harrastan lukemista, lenkkeilyä, Pleikkarin pelaamista, musiikin kuuntelua, valokuvaamista ja kirjoittamista. </p>
                                         <p className="skillTitle">TAIDOT</p>
                                         <div className="skillBadges">
                                             {["React", "React Native", "HTML", "CSS", "WordPress", "Javascript"].map(skill => (

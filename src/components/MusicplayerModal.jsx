@@ -12,12 +12,14 @@ import redletterdaym4a from "../assets/songs/redletterday.m4a";
 import creationscrown from "../assets/songs/creationscrown.m4a";
 import knightanddragon_img from "../assets/knightdragon_img.png";
 import knightanddragon from "../assets/songs/knightanddragon.mp3";
-import pixelatedlegends_img from "../assets/pixelatedlegends_img.png"
-import pixelatedlegends from "../assets/songs/pixelatedlegends.mp3"
-import vanhamies_img from "../assets/vanhamies_img.png"
-import vanhamies from "../assets/songs/vanhamies.mp3"
+import pixelatedlegends_img from "../assets/pixelatedlegends_img.png";
+import pixelatedlegends from "../assets/songs/pixelatedlegends.mp3";
+import vanhamies_img from "../assets/vanhamies_img.png";
+import vanhamies from "../assets/songs/vanhamies.mp3";
+import humanitylost from "../assets/songs/humanitylost.mp3";
+import humanitylost_img from "../assets/humanitylost_img.png"
 import "./MusicPlayerModal.css";
-import { aquamarinelyrics, creationscrownlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics, vanhamieslyrics } from "../data/lyrics";
+import { aquamarinelyrics, creationscrownlyrics, humanitylostlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics, vanhamieslyrics } from "../data/lyrics";
 
 
 const track = [
@@ -29,6 +31,7 @@ const track = [
     {id: 6, title: "Knight and Dragon", artist: "Missourin Vuori", artwork: knightanddragon_img, src: knightanddragon, lyrics: knightanddragonlyrics},
     {id: 7, title: "Pixelated Legends", artist: "Missourin Vuori", artwork: pixelatedlegends_img, src: pixelatedlegends, lyrics: pixelatedlegenslyrics},
     {id: 8, title: "Vanha Mies", artist: "Missourin Vuori", artwork: vanhamies_img, src: vanhamies, lyrics: vanhamieslyrics},
+    {id: 9, title: "Humanity Lost", artist: "Missourin Vuori", artwork: humanitylost_img, src: humanitylost, lyrics: humanitylostlyrics}
 ]
 
 

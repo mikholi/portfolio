@@ -3,32 +3,29 @@ import { RowsPhotoAlbum } from "react-photo-album";
 import "./Gallery.css"
 
 import Lightbox from "yet-another-react-lightbox";
-// importtaa tähän react lightbox styles.css
 
 
-const photos = [
-    // kuvat tähäm
-]
+const Gallery = () => {
+
+  const [open, setOpen] =useState(false);
+
+  const galleryimages = import.meta.glob("../assets/gallerypics/*webp", {
+    eager: true,
+    import: "default",
+  });
+
+  const gallerythumbnails = import.meta.glob("../assets/gallerypics/pikkukuvat/*webp", {
+    eager: true,
+    import: "default",
+  });
 
 
-
-export default function Gallery() {
-    const [index, setIndex] = useState(-1);
-
-
-    return (
-    <>
-      <RowsPhotoAlbum
-        photos={photos}
-        onClick={({ index }) => setIndex(index)}
-      />
-
-      <Lightbox
-        open={index >= 0}
-        index={index}
-        close={() => setIndex(-1)}
-        slides={photos}
-      />
-    </>
-  );
+  return (
+    <div className="gallery-section">
+      <div className="gallery-title">Galleria</div>
+    </div>
+  )
 }
+
+
+export default Gallery

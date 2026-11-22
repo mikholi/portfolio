@@ -4,6 +4,7 @@ import { IoIosSchool } from "react-icons/io";
 import { PiFinnTheHumanFill } from "react-icons/pi";
 import { PiReadCvLogoLight } from "react-icons/pi";
 import { SiGithubcopilot } from "react-icons/si";
+import { AiOutlinePicture } from "react-icons/ai";
 import { FaMusic} from "react-icons/fa";
 
 
@@ -39,6 +40,7 @@ const Navbar = () => {
                 <a href="#education" onClick={closeMenu}><IoIosSchool />Koulutus</a>
                 <a href="#jobs" onClick={closeMenu}><PiReadCvLogoLight />CV</a>
                 <a href="#projects" onClick={closeMenu}><SiGithubcopilot />Projektit</a>
+                <a href="#gallery" onClick={closeMenu}><AiOutlinePicture/>Galleria</a>
                 <a href="#musicplayer" onClick={closeMenu}><FaMusic />AI-biisit</a>
             </div>
         </nav>
