@@ -47,5 +47,5 @@
     font-size: 1.2rem;
     font-weight: bold;
     font-family: 'Poppins', system-ui, sans-serif;
-    
+    align-self: flex-start;
 }

@@ -15,7 +15,7 @@ const Musicplayer = () =>{
 
         {open && <MusicplayerModal onClose={() => setOpen(false)} />}
             <div className="musicplayer-text">
-                Biisit ovat tehty <a href="http://www.suno.com">Sunon AI-musiikkipalvelulla</a>. Lyriikat olen kirjoittanut itse ja antamieni promptien perusteella tekoäly on toteuttanut biisit. Tämä on tällainen harrastus mitä vapaa-ajallani teen, aivan omaksi ilokseni. Lyriikoiden aiheet vaihtelevat, kirjoitan mitä milloinkin mieleeni tulee. 🐵
+                Biisit ovat tehty <a href="http://www.suno.com">Sunon AI-musiikkipalvelulla</a>. Lyriikat olen kirjoittanut itse ja antamieni promptien perusteella tekoäly on toteuttanut biisit. Tämä on tällainen harrastus mitä vapaa-ajallani teen, aivan omaksi ilokseni. Lyriikoiden aiheet vaihtelevat, kirjoitan mitä milloinkin mieleeni tulee. 😄
             </div>
         </div>
     )

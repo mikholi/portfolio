@@ -38,7 +38,7 @@ const Gallery = () => {
 
 
   return (
-    <div className="gallery-section">
+    <div className="gallery-section" id="gallery">
       <div className="gallery-title">Galleria</div>
 
       <div className="gallery-preview">
