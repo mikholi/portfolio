@@ -8,7 +8,6 @@
 
 .musicplayer-div {
     display: flex;
-    align-items: center;
     padding-top: 4rem;
     padding-bottom: 4rem;
     padding-left: 6rem;
@@ -29,6 +28,7 @@
     padding: 1rem 0;
     text-align: center;
     max-width: 700px;
+    align-items: center;
 }
 
 .MusicmodalButton {
@@ -47,5 +47,5 @@
     font-size: 1.2rem;
     font-weight: bold;
     font-family: 'Poppins', system-ui, sans-serif;
-    
+    align-self: flex-start;
 }

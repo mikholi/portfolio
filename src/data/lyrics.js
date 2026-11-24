@@ -409,3 +409,49 @@ Mihin niiden tiennyt kasvavan en
 Parta harmaantuu hiusraja pakenee
 Syy siihen on iän tuoman rappeuden`
 
+
+export const humanitylostlyrics = 
+
+`HUMANITY LOST
+
+[Verse 1]
+
+Absence of profound morality
+Crowned in rot, they kneel to vanity
+A masquerade of hollow souls
+Engraved in flesh, yet hollow-eyed ghouls
+Forever wandering aimlessly and bathing in sin
+
+[Pre chorus]
+
+Denying their emotions
+Loathing so immense
+Silence carved beneath their skin
+
+[Chorus]
+
+You are nothing but mere pawns
+Humanity lost in its most precious form
+Like sheep without a shepherd
+Their howls are voiceless in the void
+
+[Verse 2]
+
+Illusion of freedom concealed by global hoax
+Machinery fed by human fuel
+Only to profit from their death
+Mirror reflecting what they’ve consumed
+We deserve no better
+
+[Pre chorus]
+
+Denying their emotions
+Loathing so immense
+Silence carved beneath their skin
+
+[Chorus]
+
+You are nothing but mere pawns
+Humanity lost in its most precious form
+Like sheep without a shepherd
+Their howls are voiceless in the void`
