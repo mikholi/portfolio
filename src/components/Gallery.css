@@ -1,6 +1,5 @@
 .gallery-section {
     display: flex;
-    
     padding-top: 4rem;
     padding-bottom: 4rem;
     padding-left: 6rem;
@@ -45,14 +44,14 @@
 }
 
 .gallery-preview {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
     gap: 1rem;
 }
 
 .gallery-thumb {
-    width: 220px;
-    height: 160px;
+    width: 100%;
+    aspect-ratio: 11 / 8;
     object-fit: cover;
     border-radius: 8px;
     cursor: pointer;
@@ -63,4 +62,18 @@
 .gallery-thumb:hover {
     transform: scale(1.03);
     box-shadow: 0px 2px 12px rgba(100, 255, 218, 0.3);
+}
+
+@media (max-width: 768px) {
+    .gallery-section {
+        padding: 3rem 1.5rem;
+    }
+
+    .gallery-title {
+        font-size: 2rem;
+    }
+
+    .gallery-button {
+        align-self: stretch;
+    }
 }

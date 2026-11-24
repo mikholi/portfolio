@@ -4,7 +4,7 @@ import "yet-another-react-lightbox/styles.css"
 import Lightbox from "yet-another-react-lightbox";
 
 
-// Muuttaa glob-objektin taulukoksi numerojärjestyksessä (1, 2, 3 ... 10, 11)
+
 const sortedValues = (globObject) =>
   Object.keys(globObject)
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
@@ -54,7 +54,7 @@ const Gallery = () => {
       </div>
 
       <button type="button" className="gallery-button" onClick={() => openAt(0)}>
-        Aukaise Galleria
+        Avaa Galleria
       </button>
 
       <Lightbox
