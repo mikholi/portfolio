@@ -455,3 +455,61 @@ You are nothing but mere pawns
 Humanity lost in its most precious form
 Like sheep without a shepherd
 Their howls are voiceless in the void`
+
+export const whilewewereyounglyrics =
+
+`
+[Intro]
+
+Summer nights and endless roads
+Dirty sneakers and worn-out clothes
+Roaming to nowhere and beyond
+Careless and free, we chased the sun
+
+[Verse 1]
+
+No worries about tomorrow
+Roads were rocky and narrow
+Chasing girls and shenanigans
+Smoke, bottles of beer and empty cans
+The best times of my life
+
+[Chorus]
+
+While we were young, while we were wild
+Running free, just like a child
+Those golden days are still alive
+Forever burned into my mind
+
+[Verse 2]
+
+
+Causing trouble all over town
+Doing things our parents wouldn’t be proud
+In the darkness of the night 
+Breaking everything in sight
+Heavy music and pilot jackets
+Making memories we never forget
+
+[Chorus]
+
+While we were young, while we were wild
+Running free, just like a child
+Those golden days are still alive
+Forever burned into my mind
+
+[Bridge]
+
+[Bridge]
+We never thought that time would end
+Too young to lose our dearest friend
+One final day, one last goodbye
+And all our dreams were left behind
+
+
+[Chorus]
+
+While we were young, while we were wild
+Running free, just like a child
+Those golden days are still alive
+Forever burned into my mind`
