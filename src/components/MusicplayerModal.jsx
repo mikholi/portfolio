@@ -18,8 +18,10 @@ import vanhamies_img from "../assets/vanhamies_img.png";
 import vanhamies from "../assets/songs/vanhamies.mp3";
 import humanitylost from "../assets/songs/humanitylost.mp3";
 import humanitylost_img from "../assets/humanitylost_img.png"
+import whilewewereyoung_img from "../assets/whilewewereyoung_img.png"
+import whilewewereyoung from "../assets/songs/whilewewereyoung.mp3"
 import "./MusicPlayerModal.css";
-import { aquamarinelyrics, creationscrownlyrics, humanitylostlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics, vanhamieslyrics } from "../data/lyrics";
+import { aquamarinelyrics, creationscrownlyrics, humanitylostlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics, vanhamieslyrics, whilewewereyounglyrics } from "../data/lyrics";
 
 
 const track = [
@@ -31,7 +33,8 @@ const track = [
     {id: 6, title: "Knight and Dragon", artist: "Missourin Vuori", artwork: knightanddragon_img, src: knightanddragon, lyrics: knightanddragonlyrics},
     {id: 7, title: "Pixelated Legends", artist: "Missourin Vuori", artwork: pixelatedlegends_img, src: pixelatedlegends, lyrics: pixelatedlegenslyrics},
     {id: 8, title: "Vanha Mies", artist: "Missourin Vuori", artwork: vanhamies_img, src: vanhamies, lyrics: vanhamieslyrics},
-    {id: 9, title: "Humanity Lost", artist: "Missourin Vuori", artwork: humanitylost_img, src: humanitylost, lyrics: humanitylostlyrics}
+    {id: 9, title: "Humanity Lost", artist: "Missourin Vuori", artwork: humanitylost_img, src: humanitylost, lyrics: humanitylostlyrics},
+    {id: 10, title: "While We Were Young", artist: "Missourin Vuori", artwork: whilewewereyoung_img, src: whilewewereyoung,lyrics: whilewewereyounglyrics}
 ]
 
 
