@@ -499,8 +499,6 @@ Those golden days are still alive
 Forever burned into my mind
 
 [Bridge]
-
-[Bridge]
 We never thought that time would end
 Too young to lose our dearest friend
 One final day, one last goodbye
