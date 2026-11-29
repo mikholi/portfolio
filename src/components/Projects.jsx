@@ -17,6 +17,12 @@ const projects = [
 
     },
     {
+        title: "Kalsarikännit",
+        description: "Vibe-koodauksella Claude-tekoälyn kanssa toteutettu selainpeli. Sisältää karkeaa kielenkäyttöä ja huonoa huumoria. 😄",
+        link: "https://kalsarikannit.vercel.app/deploy/index.html",
+        tech: ["Vibe-koodaus"]
+    },
+    {
         title: "Mythus Aeternus",
         description: "Tekoäly-bändin nettisivut. Biisit ovat tehty Suno-tekoälypalvelulla, lyriikat olen kirjoittanut itse.",
         link: "https://mythusaeternus.vercel.app",
