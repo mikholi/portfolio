@@ -511,3 +511,115 @@ While we were young, while we were wild
 Running free, just like a child
 Those golden days are still alive
 Forever burned into my mind`
+
+export const asoulsetfreelyrics =
+
+`[Intro]
+
+Since the first glimpse of light
+Resonating in those yet-so-innocent eyes
+First breaths of air, so fulfilling
+Where is your path carved
+Is everything predetermined
+
+
+[Verse 1]
+
+First steps into the unknown
+Walking along a path of my own
+Learning to see, learning to feel
+A thousand roads ahead of me
+
+Innocence slowly fading away
+As life can make you go astray
+Dreams inside, waiting to be told
+Cling to them, let them unfold
+
+[Pre chorus]
+
+Is it fate or is it choice?
+Deep inside you hear a voice?
+As you gaze into the beyond 
+Spread your wings and soar to the skies
+
+[Chorus]
+
+Feel the wind caressing your skin
+Unleash the power what is within
+Stars shine bright and light your way
+Embrace the life you've been given today
+Dont waste precious  time away
+You're the author of your own destiny
+
+[Verse 2]
+
+Moon follows sun, the seasons turn
+Time won't stand still, so much to learn
+A thirst for knowledge, hunger for life
+We chase the light through joy and strife
+
+We leave our mark on all we hold
+Yet some stories remain untold
+Some dreams will fade, some touch the skies
+Every ending brings a new sunrise
+
+
+[Pre chorus]
+
+Is it fate or is it choice?
+Deep inside you hear a voice?
+As you gaze into the beyond 
+Spread your wings and soar to the skies
+
+[Chorus]
+
+Feel the wind caressing your skin
+Unleash the power what is within
+Stars shine bright and light your way
+Embrace the life you've been given today
+Dont waste precious  time away
+You’re the author of your own destiny
+
+
+[Bridge, emotional]
+
+Why am I here?
+What is this  sensation I’m feeling?
+Dreams of universes, so gleaming
+Is it my time, I’ve wandered far
+Looking back on all the traces left behind
+If I’m yet to leave…
+
+
+[Outro]
+
+Flying high above
+Till the end of time
+Memories of the life I lived
+Come flooding to my mind
+I shed my tears of sorrow and joy
+My shackles finally broken 
+
+No more chains to hold me down
+No more fears, no more doubts
+Every scar has shaped my soul
+Every step has made me whole
+Beyond the stars, beyond the sky
+I leave this world, feeling no fear
+Forever alive in the endless night
+A soul set free, beyond the light
+No beginning, no end in sight
+I am one with the stars tonight 
+
+
+[Chorus]
+
+Feel the wind caressing your skin
+Unleash the power what is within
+Stars shine bright and light your way
+Embrace the life you’ve been given today
+Dont waste precious  time away
+You’re the author of your own destiny`
+
+
+
