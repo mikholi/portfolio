@@ -581,7 +581,7 @@ Dont waste precious  time away
 You’re the author of your own destiny
 
 
-[Bridge, emotional]
+[Bridge]
 
 Why am I here?
 What is this  sensation I’m feeling?
