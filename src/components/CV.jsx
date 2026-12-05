@@ -9,6 +9,7 @@ const jobs = [
     {
 
         logo: wisemaster,
+        company: "Wisemaster",
         title: "Harjoittelija",
         time: "syyskuu 2026 - ",
         description: "Manuaali- ja mobiilitestaus.",
@@ -19,6 +20,7 @@ const jobs = [
     
     {
         logo: peztime,
+        company: "Peztime",
         title: "Harjoittelija",
         time: "syyskuu-lokakuu 2025",
         description: "Ensimmäisessä ammattikorkeakoulun harjoittelussa pääsin tutustumaan mobiilisovelluksen manuaalitestaukseen sekä perehtymään Flutterin alkeisiin.",
@@ -26,6 +28,7 @@ const jobs = [
     },
     {
         logo: valio,
+        company: "Valio",
         title: "Logistiikkatyöntekijä",
         time: "2021-elokuu 2026",
         description: "Aloitin Valiolla saapuvan tavaran varastolla kesätuuraajana. Työkuvaani kuuluivat saapuvan tavaran vastaanotto ja sen kirjaaminen taustajärjestelmään. Opin tuona aikana SAP-ohjelmiston perusteet. Tämän jälkeen olen työskennellyt jakeluvarastolla, joka on ääniohjattua puhekeräilyä.",
@@ -34,6 +37,7 @@ const jobs = [
 
     {
         logo: arina,
+        company: "Osuuskauppa Arina",
         title:"Myyjä",
         time: "2008-2021",
         description:"Työskentelin Osuuskauppa Arinan kahdessa hypermarketissa, Raahessa ja Kempeleessä. Vuosien varrella työskentelin kassalla, päivittäis- ja käyttötavaraosastoilla. Toimin myös varastomiehenä ja myyjävahtimestarina.",
@@ -54,7 +58,7 @@ const CV = () => {
             <div className="jobs-list">
                 {jobs.map((job, index) => (
                     <div className="jobs-card" key={index}>
-                        <img src={job.logo} alt={job.title} className="job-logo"/>
+                        <img src={job.logo} alt={`${job.company} logo`} className="job-logo"/>
                     <h3>{job.title}</h3>
                     <h4>{job.time}</h4>
                     <p>{job.description}</p>

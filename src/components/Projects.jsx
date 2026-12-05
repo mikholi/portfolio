@@ -12,7 +12,7 @@ const projects = [
     {
         title: "Portfolio",
         description: "Oma portfolio-sivusto joka tehty Reactilla.",
-        github: "https://github.com",
+        github: "https://github.com/mikholi/portfolio",
         tech: ["React", "CSS"]
 
     },
@@ -48,7 +48,6 @@ const projects = [
     {
         title: "Recipe Bank",
         description: "Ryhmätyönä toteutettu mobiilisovellus, jossa käyttäjä voi tallentaa reseptejä sekä laatimaan kauppalistoja.",
-        github: "https://github.com/psaavala/reseptipankki",
         tech: ["React Native", "Javascript"]    
     },
 

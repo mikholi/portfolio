@@ -56,7 +56,7 @@ const Hero = () => {
                                         <p><b>Vapaa-ajallani</b> harrastan lukemista, lenkkeilyä, Pleikkarin pelaamista, musiikin kuuntelua, valokuvaamista ja kirjoittamista. </p>
                                         <p className="skillTitle">TAIDOT</p>
                                         <div className="skillBadges">
-                                            {["React", "React Native", "HTML", "CSS", "WordPress", "Javascript"].map(skill => (
+                                            {["React", "React Native", "HTML", "CSS", "WordPress", "Javascript", "Manuaalitestaus", "Mobiilitestaus"].map(skill => (
                                                 <span key={skill} className="skillBadge">{skill}</span>
                                             ))}
                                         </div>
@@ -72,7 +72,7 @@ const Hero = () => {
                                             ))}
                                         </div>
                                     </div>
-                                    <img className="modalProfilepic" src={modalprofilepic} alt="ModalPic" />
+                                    <img className="modalProfilepic" src={modalprofilepic} alt="Mikko Keränen" />
                                 </div>
                             </div>
                         </div>
@@ -81,7 +81,7 @@ const Hero = () => {
             </div>
 
             <div className="profilepic">
-                <img src={profilepic} alt="Profiili" />
+                <img src={profilepic} alt="Mikko Keränen" />
             </div>
 
         </div>

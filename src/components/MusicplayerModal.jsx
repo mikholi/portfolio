@@ -111,7 +111,7 @@ return (
                 <ul className="playlist">
                     {track.map((t, index) => (
                         <li key={t.id} className={index === current ? "active" : ""} onClick={() => selectTrack(index)} >
-                            <img className="playlist-artwork" src={t.artwork} />
+                            <img className="playlist-artwork" src={t.artwork} alt="" />
                             <div>
                             <p className="playlist-title">{t.title}</p>
                             <p className="playlist-artist">{t.artist}</p>
