@@ -18,7 +18,7 @@ const projects = [
     },
     {
         title: "Kalsarikännit",
-        description: "Vibe-koodauksella Claude-tekoälyn kanssa toteutettu selainpeli. Sisältää karkeaa kielenkäyttöä ja huonoa huumoria. 😄",
+        description: "Vibe-koodauksella Claude-tekoälyn kanssa toteutettu selainpeli. Sisältää karkeaa kielenkäyttöä ja huonoa huumoria.",
         link: "https://kalsarikannit.vercel.app/deploy/index.html",
         tech: ["Vibe-koodaus"]
     },
@@ -56,7 +56,9 @@ const projects = [
         description: "Lapsille suunnattu applikaatio, johon suunnitteilla alle kouluikäisille sopivia pelejä. Tällä hetkellä vielä kesken.",
         github: "https://github.com/mikholi/children-app",
         tech: ["React Native"]
-    }
+    },
+    
+    
 ]
 
 const Projects = () => {
