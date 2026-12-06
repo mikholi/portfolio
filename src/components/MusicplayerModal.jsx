@@ -37,7 +37,7 @@ const track = [
     {id: 8, title: "Vanha Mies", artist: "Missourin Vuori", artwork: vanhamies_img, src: vanhamies, lyrics: vanhamieslyrics},
     {id: 9, title: "Humanity Lost", artist: "Missourin Vuori", artwork: humanitylost_img, src: humanitylost, lyrics: humanitylostlyrics},
     {id: 10, title: "While We Were Young", artist: "Missourin Vuori", artwork: whilewewereyoung_img, src: whilewewereyoung,lyrics: whilewewereyounglyrics},
-    {id: 11, title: "A Soul Set Free", artist: "Missourin Vuori", artwork: asoulsetfree_img, src: asoulsetfree, lyrics: asoulsetfreelyrics},
+    {id: 11, title: "Author of Your Own", artist: "Missourin Vuori", artwork: asoulsetfree_img, src: asoulsetfree, lyrics: asoulsetfreelyrics},
 ]
 
 
