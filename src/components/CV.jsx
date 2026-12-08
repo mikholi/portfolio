@@ -11,8 +11,8 @@ const jobs = [
         logo: wisemaster,
         company: "Wisemaster",
         title: "Harjoittelija",
-        time: "syyskuu 2026 - ",
-        description: "Manuaali- ja mobiilitestaus.",
+        time: "syyskuu 2026 - joulukuu 2026 ",
+        description: "Ohjelmistotestaus, johon kuului testitapausten laatiminen ja testauksen suorittaminen. Ohjelmistokehitys MAINT-tuotteen kehitystyössä.",
         skills:  [""]
 
     },
