@@ -5,18 +5,18 @@ const education = [
     {
         title: "Tradenomi, tietojenkäsittely",
         school: "Oulun Ammattikorkeakoulu",
-        graduation: "2023 - nykyhetki",
+        graduation: "syyskuu 2023 - joulukuu 2026",
     },
 
     {
         title: "Varastonhoitaja, logistiikan perustutkinto",
         school: "OSAO, Kempele",
-        graduation: "2020 - 2021",
+        graduation: "tammikuu 2020 - toukokuu 2021",
     },
     {
         title: "Merkonomi, asiakaspalvelu ja markkinointi",
         school: "Raahen Porvari- ja kauppakoulu",
-        graduation: "2007 - 2010",
+        graduation: "elokuu 2007 - toukokuu 2010",
     },
     
     
