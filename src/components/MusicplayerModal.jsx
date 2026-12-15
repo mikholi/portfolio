@@ -1,26 +1,26 @@
 import { useRef, useState, useEffect } from "react";
 import { FaPlay, FaPause, FaStepBackward, FaStepForward } from "react-icons/fa";
 import redletterIMG from "../assets/redletter.png";
-import aquamarine_img from "../assets/aquamarine_img.png"
-import creationscrown_img from "../assets/creationscrown_img.png"
-import maksamakkara_img from "../assets/maksamakkara_img.png"
-import punajuuri_img from "../assets/punajuurisalaatti_img.png"
+import aquamarine_img from "../assets/aquamarine_img.webp"
+import creationscrown_img from "../assets/creationscrown_img.webp"
+import maksamakkara_img from "../assets/maksamakkara_img.webp"
+import punajuuri_img from "../assets/punajuurisalaatti_img.webp"
 import aquamarine from "../assets/songs/aquamarine.mp3"
 import maksamakkara from "../assets/songs/maksamakkara.mp3"
 import salaatinkaiho from "../assets/songs/salaatinkaiho.m4a"
 import redletterdaym4a from "../assets/songs/redletterday.m4a";
 import creationscrown from "../assets/songs/creationscrown.m4a";
-import knightanddragon_img from "../assets/knightdragon_img.png";
+import knightanddragon_img from "../assets/knightdragon_img.webp";
 import knightanddragon from "../assets/songs/knightanddragon.mp3";
-import pixelatedlegends_img from "../assets/pixelatedlegends_img.png";
+import pixelatedlegends_img from "../assets/pixelatedlegends_img.webp";
 import pixelatedlegends from "../assets/songs/pixelatedlegends.mp3";
-import vanhamies_img from "../assets/vanhamies_img.png";
+import vanhamies_img from "../assets/vanhamies_img.webp";
 import vanhamies from "../assets/songs/vanhamies.mp3";
 import humanitylost from "../assets/songs/humanitylost.mp3";
-import humanitylost_img from "../assets/humanitylost_img.png"
-import whilewewereyoung_img from "../assets/whilewewereyoung_img.png"
+import humanitylost_img from "../assets/humanitylost_img.webp"
+import whilewewereyoung_img from "../assets/whilewewereyoung_img.webp"
 import whilewewereyoung from "../assets/songs/whilewewereyoung.mp3"
-import asoulsetfree_img from "../assets/asoulsetfree_img.png"
+import asoulsetfree_img from "../assets/asoulsetfree_img.webp"
 import asoulsetfree from "../assets/songs/asoulsetfree.mp3"
 import "./MusicPlayerModal.css";
 import { aquamarinelyrics, creationscrownlyrics, humanitylostlyrics, knightanddragonlyrics, maksamakkaralyrics, pixelatedlegenslyrics, redLetterDay, salaatinkaiholyrics, vanhamieslyrics, whilewewereyounglyrics, asoulsetfreelyrics, } from "../data/lyrics";
