@@ -2,6 +2,10 @@ import './Projects.css'
 import { FiGithub } from "react-icons/fi";
 import { IoIosLink } from "react-icons/io";
 import { FaYoutube } from "react-icons/fa";
+import kalsarikannit_img from "../assets/kalsarikannit_IMG.webp"
+import budjettiapp_img from "../assets/budjettiapp_img.webp"
+import childrenapp_img from "../assets/childrenapp_img.webp"
+import mythusaeternus_img from "../assets/mythus_img.webp"
 
 
 
@@ -19,13 +23,15 @@ const projects = [
     {
         title: "Kalsarikännit",
         description: "Vibe-koodauksella Claude-tekoälyn kanssa toteutettu selainpeli. Sisältää karkeaa kielenkäyttöä ja huonoa huumoria.",
+        screenshot: kalsarikannit_img,
         link: "https://kalsarikannit.vercel.app/deploy/index.html",
         github: "https://github.com/mikholi/kalsarikannit",
-        tech: ["Vibe-koodaus"]
+        tech: ["Vibe-koodaus", "Javascript", "HTML",]
     },
     {
         title: "Mythus Aeternus",
         description: "Tekoäly-bändin nettisivut. Biisit ovat tehty Suno-tekoälypalvelulla, lyriikat olen kirjoittanut itse.",
+        screenshot: mythusaeternus_img,
         link: "https://mythusaeternus.vercel.app",
         github: "https://github.com/mikholi/band-page",
         tech: ["React", "CSS"]
@@ -41,6 +47,8 @@ const projects = [
     {
         title: "BudgetApp",
         description: "Claude-AI:lla toteutettu budjetti-mobiiliapplikaatio. Tämä toteutettiin opinnätetyöntäni varten. Sovelluksessa käyttäjä voi tallentaa omat tulonsa ja menonsa ja tarkastella niitä.",
+        screenshot: budjettiapp_img,
+        screenshotType: "mobile",
         github: "https://github.com/mikholi/budget-app",
         tech: ["React Native", "Typescript", "Vibe-koodaus"]
 
@@ -64,6 +72,8 @@ const projects = [
     {
         title: "App for children",
         description: "Lapsille suunnattu applikaatio, johon suunnitteilla alle kouluikäisille sopivia pelejä. Tällä hetkellä vielä kesken.",
+        screenshot: childrenapp_img,
+        screenshotType: "mobile",
         github: "https://github.com/mikholi/children-app",
         tech: ["React Native"]
     },
@@ -82,6 +92,13 @@ const Projects = () => {
                     <div className="project-card" key={index}>
                         <h3>{project.title}</h3>
                         <p>{project.description}</p>
+                        {project.screenshot && (
+                            <img
+                                className={`project-screenshot ${project.screenshotType || ""}`}
+                                src={project.screenshot}
+                                alt={`${project.title} screenshot`}
+                            />
+                        )}
                         <div className="project-tech">
                             {project.tech.map((t, i) => <span key={i}>{t}</span>)}
                         </div>
