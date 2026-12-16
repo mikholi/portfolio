@@ -20,12 +20,14 @@ const projects = [
         title: "Kalsarikännit",
         description: "Vibe-koodauksella Claude-tekoälyn kanssa toteutettu selainpeli. Sisältää karkeaa kielenkäyttöä ja huonoa huumoria.",
         link: "https://kalsarikannit.vercel.app/deploy/index.html",
+        github: "https://github.com/mikholi/kalsarikannit",
         tech: ["Vibe-koodaus"]
     },
     {
         title: "Mythus Aeternus",
         description: "Tekoäly-bändin nettisivut. Biisit ovat tehty Suno-tekoälypalvelulla, lyriikat olen kirjoittanut itse.",
         link: "https://mythusaeternus.vercel.app",
+        github: "https://github.com/mikholi/band-page",
         tech: ["React", "CSS"]
     },
 
@@ -34,6 +36,14 @@ const projects = [
         description: "Opinnäytetyöni, joka valmistui keväällä 2026. Työ käsittelee mobiilisovelluksen kehittämistä vibe-koodausta apuna käyttäen.",
         link: "https://www.theseus.fi/handle/10024/925362",
         tech: [],
+
+    },
+    {
+        title: "BudgetApp",
+        description: "Claude-AI:lla toteutettu budjetti-mobiiliapplikaatio. Tämä toteutettiin opinnätetyöntäni varten. Sovelluksessa käyttäjä voi tallentaa omat tulonsa ja menonsa ja tarkastella niitä.",
+        github: "https://github.com/mikholi/budget-app",
+        tech: ["React Native", "Typescript", "Vibe-koodaus"]
+
 
     },
 
