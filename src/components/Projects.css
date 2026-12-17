@@ -74,6 +74,55 @@
     margin: 15px auto;
 }
 
+
+/* Klikattavat projektikuvat */
+.project-screenshot {
+    cursor:grab;
+}
+
+/* Lightbox-tausta */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 30px;
+    cursor: zoom-out;
+}
+
+/* Suurennettu kuva */
+.lightbox-image {
+    max-width: 90vw;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    cursor: grab;
+}
+
+/* Sulkemispainike */
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    font-size: 40px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 10000;
+}
+
+.lightbox-close:hover {
+    color: #d4af37;
+}
+
+
 .project-tech span {
     background: rgba(100, 255, 218, 0.1);
     color: var(--accent);
