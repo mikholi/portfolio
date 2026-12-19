@@ -24,7 +24,7 @@ const Hero = () => {
                     repeat={0}
                 />
                 <TypeAnimation
-                    sequence={["Tietojenkäsittelyn opiskelija", 2000]}
+                    sequence={["Tietojenkäsittelyn tradenomi", 2000]}
                     wrapper="div"
                     className="aboutmetitle-occupation"
                     speed={1}
