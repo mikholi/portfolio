@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { TypeAnimation } from "react-type-animation"
-import profilepic from "../assets/profilepic.jpeg"
+import profilepic from "../assets/profilepic2.webp"
 import modalprofilepic from "../assets/modalprofilepic.jpeg"
 import './Hero.css'
 
