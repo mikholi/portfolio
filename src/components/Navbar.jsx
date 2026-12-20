@@ -38,7 +38,7 @@ const Navbar = () => {
             <div className={`navbar-links ${scrolled ? 'scrolled' : ''} ${menuOpen ? 'mobile-open' : ''}`}>
                 <a href="#hero" onClick={closeMenu}><PiFinnTheHumanFill />Minä</a>
                 <a href="#education" onClick={closeMenu}><IoIosSchool />Koulutus</a>
-                <a href="#jobs" onClick={closeMenu}><PiReadCvLogoLight />CV</a>
+                <a href="#jobs" onClick={closeMenu}><PiReadCvLogoLight />Työkokemus</a>
                 <a href="#projects" onClick={closeMenu}><SiGithubcopilot />Projektit</a>
                 <a href="#gallery" onClick={closeMenu}><AiOutlinePicture/>Galleria</a>
                 <a href="#musicplayer" onClick={closeMenu}><FaMusic />AI-biisit</a>
